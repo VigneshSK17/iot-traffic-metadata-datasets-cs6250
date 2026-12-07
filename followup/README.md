@@ -95,6 +95,40 @@ the two selected prediction sets pass independent validation. Original inputs
 and baseline results remain unchanged. See `results/neural_tuning_check/SUMMARY.txt`
 for commands, all candidate validation scores and the verification artifacts.
 
+## Training seeds and history lengths
+
+Run `.venv/bin/python -m followup.seed_history --output results/neural_seed_history_repeat`
+with a fresh output directory. On fixed UNSW unseen-product assignment 42, this
+repeats original-width CNN/LSTM training at seeds 42/43/44 with 20-record histories,
+and compares histories of 5/10/20 at training seed 42. It reuses the two saved
+controls and runs eight new cases. This is one factor at a time, not a full grid.
+Widths and optimizer settings remain at their original defaults. Checkpoints
+use familiar-product validation; all prespecified test outcomes are reported.
+
+| Model | Training seed 42 | Seed 43 | Seed 44 | Mean test F1 |
+|---|---:|---:|---:|---:|
+| CNN, history 20 | 0.0564 | 0.0416 | 0.0753 | 0.0578 |
+| LSTM, history 20 | 0.1917 | 0.1969 | 0.0864 | 0.1583 |
+
+| Model | History 5 test F1 | History 10 test F1 | History 20 test F1 | Length preferred by validation |
+|---|---:|---:|---:|---:|
+| CNN, seed 42 | 0.1224 | 0.0977 | 0.0564 | 20 |
+| LSTM, seed 42 | 0.2128 | 0.2510 | 0.1917 | 10 |
+
+History tuning helps LSTM under the validation selection rule: test F1 improves
+from 0.1917 to 0.2510. Shorter CNN histories also improve test F1, but validation
+still prefers length 20; its test-best length is not a validation-selected win.
+Training randomness produces substantial variation, especially for LSTM. These
+seeds do not add independent product replications, and shorter histories have
+not been replicated across seeds. This remains exploratory on one assignment.
+See `results/neural_seed_history_check/SUMMARY.txt` for details and checks.
+
+Individual experiments accept `--neural-model-seed` (initialization and minibatch
+order) and `--neural-history-length` (1-20 records including the target). Defaults
+remain 42 and 20. `--seed` continues to control product/split assignment; endpoint
+sampling remains fixed. History clipping preserves session boundaries and uses
+the most recent records, while keeping right padding at tensor length 20.
+
 ## Evaluation contract
 
 - Merge IP Camera/Smart Camera into Camera. Other labels inherit the original

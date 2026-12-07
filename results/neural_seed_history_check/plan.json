@@ -1,0 +1,63 @@
+{
+  "dataset": "unsw",
+  "assignment_seed": 42,
+  "training_endpoint_sampling_seed": 42,
+  "validation_endpoint_sampling_seed": 43,
+  "model_seed_history_pairs": [
+    [
+      42,
+      20
+    ],
+    [
+      43,
+      20
+    ],
+    [
+      44,
+      20
+    ],
+    [
+      42,
+      5
+    ],
+    [
+      42,
+      10
+    ]
+  ],
+  "reused_controls": {
+    "cnn": "results/neural_budget_check/runs/unsw_unseen_rich_42_cnn_30",
+    "lstm": "results/neural_budget_check/runs/unsw_unseen_rich_42_lstm_30"
+  },
+  "fixed": {
+    "features": "rich",
+    "width_multiplier": 1,
+    "learning_rate": 0.001,
+    "weight_decay": 0.0,
+    "maximum_epochs": 30,
+    "early_stopping_patience": 2
+  },
+  "design": "One factor at a time; not a full seed-by-history grid.",
+  "seed_effect": "Initialization and minibatch ordering; split and endpoint samples fixed.",
+  "history_effect": "Most recent records including target; session boundaries and gap feature fixed. Padding stays at 20.",
+  "selection": "Checkpoint by known-product validation. All predefined tests reported. History ties retain baseline first, then grid order.",
+  "limitations": [
+    "Exploratory after prior test inspection.",
+    "One product assignment; seeds are not new product replications.",
+    "Validation contains familiar products.",
+    "No history-by-seed or optimizer-by-history interaction tested."
+  ],
+  "source_sha256": {
+    "processed/unsw_iot_dataset.parquet": "81cdd98252475d68cbadaebac9042e2ea9fc73639f2dd38f2114b8954c8705a3",
+    "results/neural_budget_check/runs/unsw_unseen_rich_42_cnn_30/result.json": "3db5bd50cbfd71fd4a31d7a6f13f48072490dcd861fbea858369afbefc940fe0",
+    "results/neural_budget_check/runs/unsw_unseen_rich_42_cnn_30/source.json": "c91a6c8742f12c3fe9eea239b90b9cdd1e859729423e77ac720d7dd1585935d2",
+    "results/neural_budget_check/runs/unsw_unseen_rich_42_cnn_30/split.json": "65b33b4d11092e1242db3ed0993ed4f2c1b3ad7ebee09f9f4ffd129d7decfe15",
+    "results/neural_budget_check/runs/unsw_unseen_rich_42_cnn_30/membership.parquet": "0baa4db3809848050243358e8f5be361c262fdf93c27a9b834d57c3020590b07",
+    "results/neural_budget_check/runs/unsw_unseen_rich_42_cnn_30/ordered.pt": "c3a254d86fad11e6ee45ecff166394402c89adfbb74348eca38d74973640f8a9",
+    "results/neural_budget_check/runs/unsw_unseen_rich_42_lstm_30/result.json": "8f237ac8f05e1803aa382b0806931b4952f03344880489ddaa0f008861fa9dc2",
+    "results/neural_budget_check/runs/unsw_unseen_rich_42_lstm_30/source.json": "c91a6c8742f12c3fe9eea239b90b9cdd1e859729423e77ac720d7dd1585935d2",
+    "results/neural_budget_check/runs/unsw_unseen_rich_42_lstm_30/split.json": "65b33b4d11092e1242db3ed0993ed4f2c1b3ad7ebee09f9f4ffd129d7decfe15",
+    "results/neural_budget_check/runs/unsw_unseen_rich_42_lstm_30/membership.parquet": "0baa4db3809848050243358e8f5be361c262fdf93c27a9b834d57c3020590b07",
+    "results/neural_budget_check/runs/unsw_unseen_rich_42_lstm_30/ordered.pt": "fc8274f7838125286991a0843229246168dd4f51f6397f0514d96d05068797bb"
+  }
+}

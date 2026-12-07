@@ -1,0 +1,217 @@
+{
+  "runs": [
+    {
+      "model": "cnn",
+      "model_seed": 42,
+      "history_length": 20,
+      "reused": true,
+      "record_macro_f1": 0.0563941528096041,
+      "observation_macro_f1": 0.06234769398402682,
+      "validation_macro_f1": 0.9875623159759718,
+      "best_epoch": 4,
+      "epochs_completed": 6,
+      "result_path": "results/neural_budget_check/runs/unsw_unseen_rich_42_cnn_30/result.json"
+    },
+    {
+      "model": "lstm",
+      "model_seed": 42,
+      "history_length": 20,
+      "reused": true,
+      "record_macro_f1": 0.1916726786123964,
+      "observation_macro_f1": 0.1793619222836812,
+      "validation_macro_f1": 0.9896055355155642,
+      "best_epoch": 5,
+      "epochs_completed": 7,
+      "result_path": "results/neural_budget_check/runs/unsw_unseen_rich_42_lstm_30/result.json"
+    },
+    {
+      "model": "cnn",
+      "model_seed": 43,
+      "history_length": 20,
+      "reused": false,
+      "record_macro_f1": 0.041647183560210785,
+      "observation_macro_f1": 0.04578916275810101,
+      "validation_macro_f1": 0.9807393678199963,
+      "best_epoch": 1,
+      "epochs_completed": 3,
+      "result_path": "results/neural_seed_history_check/runs/unsw_unseen_rich_42_cnn_s43_h20/result.json",
+      "matched_baseline_artifacts": {
+        "source.json": true,
+        "split.json": true,
+        "membership.parquet": true
+      }
+    },
+    {
+      "model": "cnn",
+      "model_seed": 44,
+      "history_length": 20,
+      "reused": false,
+      "record_macro_f1": 0.0753232570859448,
+      "observation_macro_f1": 0.08373270665292762,
+      "validation_macro_f1": 0.9879599326475704,
+      "best_epoch": 6,
+      "epochs_completed": 8,
+      "result_path": "results/neural_seed_history_check/runs/unsw_unseen_rich_42_cnn_s44_h20/result.json",
+      "matched_baseline_artifacts": {
+        "source.json": true,
+        "split.json": true,
+        "membership.parquet": true
+      }
+    },
+    {
+      "model": "cnn",
+      "model_seed": 42,
+      "history_length": 5,
+      "reused": false,
+      "record_macro_f1": 0.12239500542228851,
+      "observation_macro_f1": 0.14734986871178368,
+      "validation_macro_f1": 0.9196871782769402,
+      "best_epoch": 1,
+      "epochs_completed": 3,
+      "result_path": "results/neural_seed_history_check/runs/unsw_unseen_rich_42_cnn_s42_h5/result.json",
+      "matched_baseline_artifacts": {
+        "source.json": true,
+        "split.json": true,
+        "membership.parquet": true
+      }
+    },
+    {
+      "model": "cnn",
+      "model_seed": 42,
+      "history_length": 10,
+      "reused": false,
+      "record_macro_f1": 0.09766470021109588,
+      "observation_macro_f1": 0.1266548883761896,
+      "validation_macro_f1": 0.984493370882421,
+      "best_epoch": 7,
+      "epochs_completed": 9,
+      "result_path": "results/neural_seed_history_check/runs/unsw_unseen_rich_42_cnn_s42_h10/result.json",
+      "matched_baseline_artifacts": {
+        "source.json": true,
+        "split.json": true,
+        "membership.parquet": true
+      }
+    },
+    {
+      "model": "lstm",
+      "model_seed": 43,
+      "history_length": 20,
+      "reused": false,
+      "record_macro_f1": 0.19692609407101988,
+      "observation_macro_f1": 0.19981403244366616,
+      "validation_macro_f1": 0.9882312906369265,
+      "best_epoch": 5,
+      "epochs_completed": 7,
+      "result_path": "results/neural_seed_history_check/runs/unsw_unseen_rich_42_lstm_s43_h20/result.json",
+      "matched_baseline_artifacts": {
+        "source.json": true,
+        "split.json": true,
+        "membership.parquet": true
+      }
+    },
+    {
+      "model": "lstm",
+      "model_seed": 44,
+      "history_length": 20,
+      "reused": false,
+      "record_macro_f1": 0.08638916646151434,
+      "observation_macro_f1": 0.10339843380537302,
+      "validation_macro_f1": 0.9879973665643584,
+      "best_epoch": 3,
+      "epochs_completed": 5,
+      "result_path": "results/neural_seed_history_check/runs/unsw_unseen_rich_42_lstm_s44_h20/result.json",
+      "matched_baseline_artifacts": {
+        "source.json": true,
+        "split.json": true,
+        "membership.parquet": true
+      }
+    },
+    {
+      "model": "lstm",
+      "model_seed": 42,
+      "history_length": 5,
+      "reused": false,
+      "record_macro_f1": 0.21277184763791795,
+      "observation_macro_f1": 0.3375297095478359,
+      "validation_macro_f1": 0.9551912601485508,
+      "best_epoch": 8,
+      "epochs_completed": 10,
+      "result_path": "results/neural_seed_history_check/runs/unsw_unseen_rich_42_lstm_s42_h5/result.json",
+      "matched_baseline_artifacts": {
+        "source.json": true,
+        "split.json": true,
+        "membership.parquet": true
+      }
+    },
+    {
+      "model": "lstm",
+      "model_seed": 42,
+      "history_length": 10,
+      "reused": false,
+      "record_macro_f1": 0.2509888413722715,
+      "observation_macro_f1": 0.3058815952496391,
+      "validation_macro_f1": 0.9915087140913282,
+      "best_epoch": 9,
+      "epochs_completed": 11,
+      "result_path": "results/neural_seed_history_check/runs/unsw_unseen_rich_42_lstm_s42_h10/result.json",
+      "matched_baseline_artifacts": {
+        "source.json": true,
+        "split.json": true,
+        "membership.parquet": true
+      }
+    }
+  ],
+  "summary": {
+    "cnn": {
+      "training_seeds": [
+        42,
+        43,
+        44
+      ],
+      "seed_test_mean": 0.05778819781858655,
+      "seed_test_min": 0.041647183560210785,
+      "seed_test_max": 0.0753232570859448,
+      "seed_test_sample_std": 0.016881261894270895,
+      "history_selected_by_validation": {
+        "model": "cnn",
+        "model_seed": 42,
+        "history_length": 20,
+        "reused": true,
+        "record_macro_f1": 0.0563941528096041,
+        "observation_macro_f1": 0.06234769398402682,
+        "validation_macro_f1": 0.9875623159759718,
+        "best_epoch": 4,
+        "epochs_completed": 6,
+        "result_path": "results/neural_budget_check/runs/unsw_unseen_rich_42_cnn_30/result.json"
+      }
+    },
+    "lstm": {
+      "training_seeds": [
+        42,
+        43,
+        44
+      ],
+      "seed_test_mean": 0.1583293130483102,
+      "seed_test_min": 0.08638916646151434,
+      "seed_test_max": 0.19692609407101988,
+      "seed_test_sample_std": 0.06235734208329027,
+      "history_selected_by_validation": {
+        "model": "lstm",
+        "model_seed": 42,
+        "history_length": 10,
+        "reused": false,
+        "record_macro_f1": 0.2509888413722715,
+        "observation_macro_f1": 0.3058815952496391,
+        "validation_macro_f1": 0.9915087140913282,
+        "best_epoch": 9,
+        "epochs_completed": 11,
+        "result_path": "results/neural_seed_history_check/runs/unsw_unseen_rich_42_lstm_s42_h10/result.json",
+        "matched_baseline_artifacts": {
+          "source.json": true,
+          "split.json": true,
+          "membership.parquet": true
+        }
+      }
+    }
+  }
+}

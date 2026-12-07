@@ -27,3 +27,7 @@ results/neural_tuning_check/**/*.parquet
 results/neural_tuning_check/**/*.joblib
 results/neural_tuning_check/**/*.pt
 results/neural_tuning_check/*.log
+results/neural_seed_history_check/runs/**/*.parquet
+results/neural_seed_history_check/runs/**/*.joblib
+results/neural_seed_history_check/runs/**/*.pt
+results/neural_seed_history_check/*.log

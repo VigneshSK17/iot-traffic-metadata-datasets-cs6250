@@ -69,10 +69,10 @@ def choose(candidates):
 
 
 def evaluate_selected(selection, expected_fingerprints):
-    def runner(train,validation,test,train_ids,val_ids,count,model_name,output,epochs,width,lr,wd):
+    def runner(train,validation,test,train_ids,val_ids,count,model_name,output,epochs,width,lr,wd,model_seed=42):
         if fingerprint(train,train_ids)!=expected_fingerprints['train'] or fingerprint(validation,val_ids)!=expected_fingerprints['validation']:
             raise ValueError('Evaluation inputs differ from tuning inputs')
-        if width!=1 or lr!=selection['learning_rate'] or wd!=selection['weight_decay']:
+        if width!=1 or lr!=selection['learning_rate'] or wd!=selection['weight_decay'] or model_seed!=42:
             raise ValueError('Evaluation settings differ from frozen selection')
         factory=FlowCNN if model_name=='cnn' else FlowLSTM
         model=factory(train.features.shape[1],count)

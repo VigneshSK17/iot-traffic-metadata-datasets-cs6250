@@ -92,7 +92,7 @@ def history_summary(values, lengths):
 
 
 def neural_probabilities(train, validation, test, train_ids, val_ids, count, model_name, output, epochs=5, width_multiplier=1,
-                         learning_rate=.001, weight_decay=0.):
+                         learning_rate=.001, weight_decay=0., model_seed=42):
     import torch
     from models.cnn import FlowCNN
     from models.lstm import FlowLSTM, train_model
@@ -101,7 +101,7 @@ def neural_probabilities(train, validation, test, train_ids, val_ids, count, mod
     torch.set_num_threads(4)
     factory = (partial(FlowLSTM, hidden_size=64 * width_multiplier) if model_name == 'lstm'
                else partial(FlowCNN, channels=32 * width_multiplier))
-    args = Namespace(seed=42, epochs=epochs, batch_size=256, output=output, cic_reference=None,
+    args = Namespace(seed=model_seed, epochs=epochs, batch_size=256, output=output, cic_reference=None,
                      learning_rate=learning_rate, weight_decay=weight_decay)
     # train_model selects a checkpoint using known-product validation, not test.
     history = train_model(train, validation, train_ids, val_ids, count, 'ordered', args,
@@ -137,12 +137,18 @@ def run(args, *, neural_runner=neural_probabilities):
     width_multiplier = getattr(args, 'neural_width_multiplier', 1)
     learning_rate = getattr(args, 'neural_learning_rate', .001)
     weight_decay = getattr(args, 'neural_weight_decay', 0.)
+    model_seed = getattr(args, 'neural_model_seed', 42)
+    history_length = getattr(args, 'neural_history_length', 20)
     if neural_epochs < 1:
         raise ValueError('neural_epochs must be positive')
     if width_multiplier < 1 or (args.model == 'rf' and width_multiplier != 1):
         raise ValueError('neural_width_multiplier must be positive and applies only to neural models')
     if not np.isfinite(learning_rate) or learning_rate <= 0 or not np.isfinite(weight_decay) or weight_decay < 0:
         raise ValueError('neural learning rate must be positive and weight decay nonnegative')
+    if model_seed < 0 or not 1 <= history_length <= 20:
+        raise ValueError('neural model seed must be nonnegative and history length between 1 and 20')
+    if args.model == 'rf' and (model_seed != 42 or history_length != 20):
+        raise ValueError('neural model seed and history length apply only to neural models')
     started = time.monotonic()
     output = Path(args.output)
     output.mkdir(parents=True, exist_ok=False)
@@ -198,12 +204,13 @@ def run(args, *, neural_runner=neural_probabilities):
             for split in ['train', 'validation', 'test']:
                 ids = meta.index[meta['split'] == split].to_numpy()
                 labels = np.searchsorted(categories, meta.loc[ids, 'category'].to_numpy())
-                splits[split] = Flows(transformed[ids], labels, meta.loc[ids, 'context_length'].to_numpy(), ids)
+                lengths = meta.loc[ids, 'context_length'].to_numpy().clip(max=history_length)
+                splits[split] = Flows(transformed[ids], labels, lengths, ids)
                 chosen = train_ids if split == 'train' else val_ids
                 local_ids[split] = np.searchsorted(ids, chosen) if split != 'test' else np.arange(len(ids))
             probabilities, history = neural_runner(splits['train'], splits['validation'], splits['test'],
                 local_ids['train'], local_ids['validation'], len(categories), args.model, output,
-                neural_epochs, width_multiplier, learning_rate, weight_decay)
+                neural_epochs, width_multiplier, learning_rate, weight_decay, model_seed)
             joblib.dump(prep, output / 'preprocessing.joblib')
     else:
         # Preserve the legacy RF's native NaN routing and original bootstrap row order.
@@ -233,10 +240,10 @@ def run(args, *, neural_runner=neural_probabilities):
         'dataset': args.dataset, 'protocol': args.protocol, 'features': args.features,
         'model': args.model, 'pca': args.pca, 'history': args.history or args.model != 'rf',
         'original_labels': args.original_labels, 'assignment_seed': args.seed,
-        'model_seed': 42, 'numeric_features': numeric, 'categorical_features': categorical,
+        'model_seed': model_seed, 'numeric_features': numeric, 'categorical_features': categorical,
         'settings': {'rf_trees': 100, 'rf_max_depth': None, 'threads': 4,
                      'train_per_category_limit': 0 if args.protocol == 'audit_random' else 20000,
-                     'validation_per_category_limit': 4000, 'history_length': 20,
+                     'validation_per_category_limit': 4000, 'history_length': history_length,
                      'neural_epochs': neural_epochs, 'neural_batch_size': 256,
                      'neural_width_multiplier': width_multiplier,
                      'optimizer': 'Adam', 'learning_rate': learning_rate, 'weight_decay': weight_decay,
@@ -273,6 +280,10 @@ def parser():
     p.add_argument('--neural-width-multiplier', type=int, choices=[1, 2, 4], default=1)
     p.add_argument('--neural-learning-rate', type=float, default=.001)
     p.add_argument('--neural-weight-decay', type=float, default=0.)
+    p.add_argument('--neural-model-seed', type=int, default=42,
+                   help='Training initialization and minibatch order; --seed controls the data split')
+    p.add_argument('--neural-history-length', type=int, choices=range(1, 21), default=20,
+                   help='Maximum records including the target; shorter histories retain right padding')
     p.add_argument('--pca', action='store_true')
     p.add_argument('--history', action='store_true')
     p.add_argument('--original-labels', action='store_true')
