@@ -4,6 +4,7 @@ import argparse
 import importlib.metadata
 import time
 from pathlib import Path
+from functools import partial
 
 import joblib
 import numpy as np
@@ -90,21 +91,37 @@ def history_summary(values, lengths):
     return np.asarray(output, dtype=np.float32)
 
 
-def neural_probabilities(train, validation, test, train_ids, val_ids, count, model_name, output):
+def neural_probabilities(train, validation, test, train_ids, val_ids, count, model_name, output, epochs=5, width_multiplier=1,
+                         learning_rate=.001, weight_decay=0.):
     import torch
     from models.cnn import FlowCNN
     from models.lstm import FlowLSTM, train_model
     from argparse import Namespace
 
     torch.set_num_threads(4)
-    factory = FlowLSTM if model_name == 'lstm' else FlowCNN
-    args = Namespace(seed=42, epochs=5, batch_size=256, output=output, cic_reference=None)
+    factory = (partial(FlowLSTM, hidden_size=64 * width_multiplier) if model_name == 'lstm'
+               else partial(FlowCNN, channels=32 * width_multiplier))
+    args = Namespace(seed=42, epochs=epochs, batch_size=256, output=output, cic_reference=None,
+                     learning_rate=learning_rate, weight_decay=weight_decay)
     # train_model selects a checkpoint using known-product validation, not test.
     history = train_model(train, validation, train_ids, val_ids, count, 'ordered', args,
                           torch.device('cpu'), model_factory=factory)
     model = factory(train.features.shape[1], count)
     model.load_state_dict(torch.load(output / 'ordered.pt', weights_only=True))
+    history['architecture'] = {
+        'width_multiplier': width_multiplier,
+        'input_features': train.features.shape[1],
+        'classes': count,
+        'trainable_parameters': sum(p.numel() for p in model.parameters() if p.requires_grad),
+        'hidden_size' if model_name == 'lstm' else 'channels':
+            (64 if model_name == 'lstm' else 32) * width_multiplier,
+    }
     model.eval()
+    return neural_inference(model, test), history
+
+
+def neural_inference(model, test):
+    import torch
     from models.lstm import make_batch
     probabilities = []
     with torch.inference_mode():
@@ -112,10 +129,20 @@ def neural_probabilities(train, validation, test, train_ids, val_ids, count, mod
             endpoints = np.arange(start, min(start + 1024, len(test.labels)))
             values, lengths, _ = make_batch(test, endpoints, None, torch.device('cpu'))
             probabilities.append(torch.softmax(model(values, lengths), 1).numpy())
-    return np.concatenate(probabilities), history
+    return np.concatenate(probabilities)
 
 
-def run(args):
+def run(args, *, neural_runner=neural_probabilities):
+    neural_epochs = getattr(args, 'neural_epochs', 5)
+    width_multiplier = getattr(args, 'neural_width_multiplier', 1)
+    learning_rate = getattr(args, 'neural_learning_rate', .001)
+    weight_decay = getattr(args, 'neural_weight_decay', 0.)
+    if neural_epochs < 1:
+        raise ValueError('neural_epochs must be positive')
+    if width_multiplier < 1 or (args.model == 'rf' and width_multiplier != 1):
+        raise ValueError('neural_width_multiplier must be positive and applies only to neural models')
+    if not np.isfinite(learning_rate) or learning_rate <= 0 or not np.isfinite(weight_decay) or weight_decay < 0:
+        raise ValueError('neural learning rate must be positive and weight decay nonnegative')
     started = time.monotonic()
     output = Path(args.output)
     output.mkdir(parents=True, exist_ok=False)
@@ -174,8 +201,9 @@ def run(args):
                 splits[split] = Flows(transformed[ids], labels, meta.loc[ids, 'context_length'].to_numpy(), ids)
                 chosen = train_ids if split == 'train' else val_ids
                 local_ids[split] = np.searchsorted(ids, chosen) if split != 'test' else np.arange(len(ids))
-            probabilities, history = neural_probabilities(splits['train'], splits['validation'], splits['test'],
-                local_ids['train'], local_ids['validation'], len(categories), args.model, output)
+            probabilities, history = neural_runner(splits['train'], splits['validation'], splits['test'],
+                local_ids['train'], local_ids['validation'], len(categories), args.model, output,
+                neural_epochs, width_multiplier, learning_rate, weight_decay)
             joblib.dump(prep, output / 'preprocessing.joblib')
     else:
         # Preserve the legacy RF's native NaN routing and original bootstrap row order.
@@ -209,8 +237,9 @@ def run(args):
         'settings': {'rf_trees': 100, 'rf_max_depth': None, 'threads': 4,
                      'train_per_category_limit': 0 if args.protocol == 'audit_random' else 20000,
                      'validation_per_category_limit': 4000, 'history_length': 20,
-                     'neural_epochs': 5, 'neural_batch_size': 256,
-                     'optimizer': 'Adam', 'learning_rate': .001,
+                     'neural_epochs': neural_epochs, 'neural_batch_size': 256,
+                     'neural_width_multiplier': width_multiplier,
+                     'optimizer': 'Adam', 'learning_rate': learning_rate, 'weight_decay': weight_decay,
                      'rf_missing_values': 'native' if args.protocol == 'audit_random' and args.features in ('legacy', 'no_identifiers') else 'training_median_and_indicators'},
         'categories': categories, 'feature_quality': quality, 'record': record_metrics,
         'observation_60s': observation_metrics, 'neural_training': history,
@@ -240,6 +269,10 @@ def parser():
     p.add_argument('--features', choices=['legacy', 'no_identifiers', 'compact', 'rich'], required=True)
     p.add_argument('--seed', type=int, default=42)
     p.add_argument('--model', choices=['rf', 'cnn', 'lstm'], default='rf')
+    p.add_argument('--neural-epochs', type=int, default=5)
+    p.add_argument('--neural-width-multiplier', type=int, choices=[1, 2, 4], default=1)
+    p.add_argument('--neural-learning-rate', type=float, default=.001)
+    p.add_argument('--neural-weight-decay', type=float, default=0.)
     p.add_argument('--pca', action='store_true')
     p.add_argument('--history', action='store_true')
     p.add_argument('--original-labels', action='store_true')

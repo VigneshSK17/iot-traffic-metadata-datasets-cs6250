@@ -1,0 +1,36 @@
+{
+  "comparisons": [
+    {
+      "model": "cnn",
+      "selected_trial": "cnn_lr0.003_wd0.0001",
+      "validation_baseline": 0.9875623159759718,
+      "validation_tuned": 0.9893183595180426,
+      "record_f1_baseline": 0.0563941528096041,
+      "record_f1_tuned": 0.06377194048339199,
+      "record_f1_delta": 0.00737778767378789,
+      "observation_f1_baseline": 0.06234769398402682,
+      "observation_f1_tuned": 0.0744220756911732,
+      "matched_baseline_artifacts": {
+        "source.json": true,
+        "split.json": true,
+        "membership.parquet": true
+      }
+    },
+    {
+      "model": "lstm",
+      "selected_trial": "lstm_lr0.001_wd0.0001",
+      "validation_baseline": 0.9896055355155642,
+      "validation_tuned": 0.9921584484317194,
+      "record_f1_baseline": 0.1916726786123964,
+      "record_f1_tuned": 0.08973694244517254,
+      "record_f1_delta": -0.10193573616722386,
+      "observation_f1_baseline": 0.1793619222836812,
+      "observation_f1_tuned": 0.09296540529999872,
+      "matched_baseline_artifacts": {
+        "source.json": true,
+        "split.json": true,
+        "membership.parquet": true
+      }
+    }
+  ]
+}

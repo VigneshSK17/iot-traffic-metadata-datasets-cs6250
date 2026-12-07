@@ -14,11 +14,11 @@ RECEPTIVE_FIELD = 1 + (KERNEL_SIZE - 1) * sum(DILATIONS)
 
 
 class FlowCNN(nn.Module):
-    def __init__(self, feature_count, class_count):
+    def __init__(self, feature_count, class_count, channels=CHANNELS):
         super().__init__()
-        self.conv1 = nn.Conv1d(feature_count, CHANNELS, KERNEL_SIZE, dilation=DILATIONS[0])
-        self.conv2 = nn.Conv1d(CHANNELS, CHANNELS, KERNEL_SIZE, dilation=DILATIONS[1])
-        self.head = nn.Linear(CHANNELS, class_count)
+        self.conv1 = nn.Conv1d(feature_count, channels, KERNEL_SIZE, dilation=DILATIONS[0])
+        self.conv2 = nn.Conv1d(channels, channels, KERNEL_SIZE, dilation=DILATIONS[1])
+        self.head = nn.Linear(channels, class_count)
 
     def forward(self, features, lengths):
         states = features.transpose(1, 2)

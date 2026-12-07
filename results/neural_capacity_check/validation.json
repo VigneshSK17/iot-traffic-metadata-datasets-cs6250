@@ -1,0 +1,18 @@
+{
+  "completed_runs_checked": 4,
+  "checks": [
+    "unique prediction IDs",
+    "finite normalized probabilities",
+    "declared category support",
+    "unseen product separation",
+    "prediction/confusion-matrix agreement",
+    "independent macro-F1 calculation",
+    "observation record-count reconciliation"
+  ],
+  "runs": [
+    "unsw_unseen_rich_42_cnn_w2",
+    "unsw_unseen_rich_42_cnn_w4",
+    "unsw_unseen_rich_42_lstm_w2",
+    "unsw_unseen_rich_42_lstm_w4"
+  ]
+}

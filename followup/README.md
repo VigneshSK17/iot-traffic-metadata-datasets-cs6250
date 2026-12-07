@@ -36,6 +36,65 @@ and a fresh `--output`. PCA is a single-record RF variant (`--pca`); the matched
 RF uses summary statistics over the same history (`--history`). The suite only
 schedules scientifically supported combinations.
 
+For a bounded neural training-duration check, pass `--neural-epochs 30` to an
+individual experiment in a fresh output directory. The default remains five
+epochs; validation checkpoint selection and early stopping remain unchanged.
+The completed check is documented in `results/neural_budget_check/README.md`.
+
+Run the separate width comparison with `.venv/bin/python -m followup.capacity`.
+It compares the saved 30-epoch-ceiling baseline to 2x and 4x wider CNNs and
+LSTMs on UNSW unseen-product assignment 42. Individual runs accept
+`--neural-width-multiplier 1|2|4`; defaults preserve the original architectures.
+All widths use the same validation checkpoint selection and early stopping.
+
+Completed width comparison (UNSW unseen products, split/model seed 42):
+
+| Model | Width | Trainable parameters | Test record macro-F1 | Test 60s macro-F1 |
+|---|---:|---:|---:|---:|
+| CNN | 1x | 13,829 | 0.0564 | 0.0623 |
+| CNN | 2x | 37,893 | 0.0658 | 0.0673 |
+| CNN | 4x | 116,741 | 0.0635 | 0.0731 |
+| LSTM | 1x | 30,789 | 0.1917 | 0.1794 |
+| LSTM | 2x | 94,341 | 0.0776 | 0.0623 |
+| LSTM | 4x | 319,749 | 0.0362 | 0.0431 |
+
+The 1x rows reuse the saved training-budget baselines. Source, split and
+membership files match byte for byte for every wider run; dependency versions
+and shared training settings also match. All four saved prediction sets passed
+`tests/validate_followup.py`. Details are in
+`results/neural_capacity_check/comparison.json` and `validation.json`.
+CNN gains are small and LSTM performance decreases with width here. This is
+exploratory evidence from one partition and initialization, with fixed Adam
+settings and familiar-product validation; it does not rule out gains from other
+architectures, tuning, or partitions. Width changes preserve depth and history.
+
+## Optimizer tuning check
+
+Run `.venv/bin/python -m followup.tune_neural --output results/neural_tuning_repeat`
+with a fresh output directory. The fixed UNSW unseen-product assignment 42 sweep
+uses original model widths and six Adam configurations per family: learning rates
+0.0003/0.001/0.003 crossed with weight decay 0/0.0001. Batch size 256, a 30-epoch
+ceiling and patience two remain fixed. Both candidate selections are frozen using
+known-product validation macro-F1 before either selected checkpoint is evaluated
+on test data; checkpoints are evaluated without retraining. Losing candidates
+are not scored on test data.
+
+| Model | Baseline validation F1 | Tuned validation F1 | Baseline unseen F1 | Tuned unseen F1 |
+|---|---:|---:|---:|---:|
+| CNN | 0.9876 | 0.9893 | 0.0564 | 0.0638 |
+| LSTM | 0.9896 | 0.9922 | 0.1917 | 0.0897 |
+
+Validation selects CNN learning rate 0.003 and LSTM learning rate 0.001, both with
+weight decay 0.0001. Tuning gives a small CNN gain and a substantial LSTM loss on
+unseen products. This six-point optimizer sweep does not close the gap; it does
+not establish that hyperparameter tuning never helps. It is exploratory, uses
+one partition/initialization and familiar-product validation, and varies width
+and optimizer settings separately. Both baseline training histories reproduce
+exactly. Training/validation input fingerprints and saved split artifacts match;
+the two selected prediction sets pass independent validation. Original inputs
+and baseline results remain unchanged. See `results/neural_tuning_check/SUMMARY.txt`
+for commands, all candidate validation scores and the verification artifacts.
+
 ## Evaluation contract
 
 - Merge IP Camera/Smart Camera into Camera. Other labels inherit the original

@@ -15,4 +15,15 @@ results/followup_*/runs/**/*.joblib
 results/followup_*/runs/**/*.pt
 results/followup_*/*.log
 results/followup_dev/
+results/neural_budget_check/runs/**/*.parquet
+results/neural_budget_check/runs/**/*.joblib
+results/neural_budget_check/runs/**/*.pt
 **/__pycache__/
+results/neural_capacity_check/runs/**/*.parquet
+results/neural_capacity_check/runs/**/*.joblib
+results/neural_capacity_check/runs/**/*.pt
+results/neural_capacity_check/*.log
+results/neural_tuning_check/**/*.parquet
+results/neural_tuning_check/**/*.joblib
+results/neural_tuning_check/**/*.pt
+results/neural_tuning_check/*.log

@@ -1,0 +1,31 @@
+{
+  "original_inputs_unchanged": true,
+  "source_sha256": {
+    "processed/unsw_iot_dataset.parquet": "81cdd98252475d68cbadaebac9042e2ea9fc73639f2dd38f2114b8954c8705a3",
+    "results/neural_budget_check/runs/unsw_unseen_rich_42_cnn_30/source.json": "c91a6c8742f12c3fe9eea239b90b9cdd1e859729423e77ac720d7dd1585935d2",
+    "results/neural_budget_check/runs/unsw_unseen_rich_42_cnn_30/split.json": "65b33b4d11092e1242db3ed0993ed4f2c1b3ad7ebee09f9f4ffd129d7decfe15",
+    "results/neural_budget_check/runs/unsw_unseen_rich_42_cnn_30/membership.parquet": "0baa4db3809848050243358e8f5be361c262fdf93c27a9b834d57c3020590b07",
+    "results/neural_budget_check/runs/unsw_unseen_rich_42_cnn_30/preprocessing.joblib": "56cb0c411959b47a10a606afe3d57ffcae9d1185e836464e72cd1f5a51c4577f",
+    "results/neural_budget_check/runs/unsw_unseen_rich_42_cnn_30/ordered.pt": "c3a254d86fad11e6ee45ecff166394402c89adfbb74348eca38d74973640f8a9",
+    "results/neural_budget_check/runs/unsw_unseen_rich_42_cnn_30/result.json": "3db5bd50cbfd71fd4a31d7a6f13f48072490dcd861fbea858369afbefc940fe0",
+    "results/neural_budget_check/runs/unsw_unseen_rich_42_lstm_30/source.json": "c91a6c8742f12c3fe9eea239b90b9cdd1e859729423e77ac720d7dd1585935d2",
+    "results/neural_budget_check/runs/unsw_unseen_rich_42_lstm_30/split.json": "65b33b4d11092e1242db3ed0993ed4f2c1b3ad7ebee09f9f4ffd129d7decfe15",
+    "results/neural_budget_check/runs/unsw_unseen_rich_42_lstm_30/membership.parquet": "0baa4db3809848050243358e8f5be361c262fdf93c27a9b834d57c3020590b07",
+    "results/neural_budget_check/runs/unsw_unseen_rich_42_lstm_30/preprocessing.joblib": "56cb0c411959b47a10a606afe3d57ffcae9d1185e836464e72cd1f5a51c4577f",
+    "results/neural_budget_check/runs/unsw_unseen_rich_42_lstm_30/ordered.pt": "fc8274f7838125286991a0843229246168dd4f51f6397f0514d96d05068797bb",
+    "results/neural_budget_check/runs/unsw_unseen_rich_42_lstm_30/result.json": "8f237ac8f05e1803aa382b0806931b4952f03344880489ddaa0f008861fa9dc2"
+  },
+  "code_sha256": {
+    "followup/tune_neural.py": "7a258a38941cc619fd0de11133713862e9f12bbaac62e7da93ff29c86ef37dae",
+    "followup/experiment.py": "fdd0678c7e503604cb7ec8983ed1f36d7fac77d5a1773324365c2187beec2f8e",
+    "models/cnn.py": "361c805149e5797b704f5b690b6788015397ef4c321c1aaeec017d03028e0fa0",
+    "models/lstm.py": "83922cd3872da355d1d7115e725b2c8dd87d6f7a902afe41d0a9c7ace10c49d8"
+  },
+  "versions": {
+    "torch": "2.15.0",
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "polars": "2.2.0",
+    "scikit-learn": "1.9.1"
+  }
+}

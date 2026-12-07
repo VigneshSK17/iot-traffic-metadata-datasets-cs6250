@@ -1,0 +1,101 @@
+{
+  "selection": "Known-product validation macro-F1; all predefined widths reported.",
+  "maximum_epochs": 30,
+  "early_stopping_patience": 2,
+  "model_seed": 42,
+  "assignment_seed": 42,
+  "comparisons": [
+    {
+      "model": "cnn",
+      "width_multiplier": 1,
+      "trainable_parameters": 13829,
+      "result_path": "results/neural_budget_check/runs/unsw_unseen_rich_42_cnn_30/result.json",
+      "validation_macro_f1": 0.9875623159759718,
+      "record_macro_f1": 0.0563941528096041,
+      "observation_macro_f1": 0.06234769398402682
+    },
+    {
+      "model": "cnn",
+      "width_multiplier": 2,
+      "trainable_parameters": 37893,
+      "result_path": "results/neural_capacity_check/runs/unsw_unseen_rich_42_cnn_w2/result.json",
+      "validation_macro_f1": 0.9890953421047026,
+      "record_macro_f1": 0.0658192509232117,
+      "observation_macro_f1": 0.06728085318671857,
+      "record_f1_delta": 0.009425098113607595,
+      "best_epoch": 5,
+      "epochs_completed": 7,
+      "matched_baseline_artifacts": {
+        "source.json": true,
+        "split.json": true,
+        "membership.parquet": true
+      }
+    },
+    {
+      "model": "cnn",
+      "width_multiplier": 4,
+      "trainable_parameters": 116741,
+      "result_path": "results/neural_capacity_check/runs/unsw_unseen_rich_42_cnn_w4/result.json",
+      "validation_macro_f1": 0.9841903896037865,
+      "record_macro_f1": 0.06349388914072743,
+      "observation_macro_f1": 0.07309985273379134,
+      "record_f1_delta": 0.0070997363311233255,
+      "best_epoch": 2,
+      "epochs_completed": 4,
+      "matched_baseline_artifacts": {
+        "source.json": true,
+        "split.json": true,
+        "membership.parquet": true
+      }
+    },
+    {
+      "model": "lstm",
+      "width_multiplier": 1,
+      "trainable_parameters": 30789,
+      "result_path": "results/neural_budget_check/runs/unsw_unseen_rich_42_lstm_30/result.json",
+      "validation_macro_f1": 0.9896055355155642,
+      "record_macro_f1": 0.1916726786123964,
+      "observation_macro_f1": 0.1793619222836812
+    },
+    {
+      "model": "lstm",
+      "width_multiplier": 2,
+      "trainable_parameters": 94341,
+      "result_path": "results/neural_capacity_check/runs/unsw_unseen_rich_42_lstm_w2/result.json",
+      "validation_macro_f1": 0.9804705605285935,
+      "record_macro_f1": 0.07764540492914923,
+      "observation_macro_f1": 0.06227053352688501,
+      "record_f1_delta": -0.11402727368324717,
+      "best_epoch": 4,
+      "epochs_completed": 6,
+      "matched_baseline_artifacts": {
+        "source.json": true,
+        "split.json": true,
+        "membership.parquet": true
+      }
+    },
+    {
+      "model": "lstm",
+      "width_multiplier": 4,
+      "trainable_parameters": 319749,
+      "result_path": "results/neural_capacity_check/runs/unsw_unseen_rich_42_lstm_w4/result.json",
+      "validation_macro_f1": 0.9695036933039652,
+      "record_macro_f1": 0.0362173299456746,
+      "observation_macro_f1": 0.04312945585130791,
+      "record_f1_delta": -0.15545534866672178,
+      "best_epoch": 4,
+      "epochs_completed": 6,
+      "matched_baseline_artifacts": {
+        "source.json": true,
+        "split.json": true,
+        "membership.parquet": true
+      }
+    }
+  ],
+  "code_sha256": {
+    "followup/capacity.py": "55c9afbe1c8b4dd2a1db3aa86c26c9086de9a6fef103223f12b72e793034ff1d",
+    "followup/experiment.py": "b573cfb7c51f31a58b6017ef8731045969f482147212f847dc1527247d820ba0",
+    "models/cnn.py": "361c805149e5797b704f5b690b6788015397ef4c321c1aaeec017d03028e0fa0",
+    "models/lstm.py": "e44fa74bb58d9dbeb7bbfdab0fbdb1f04c64c07dc0f24f8059c0cb2b35eec326"
+  }
+}

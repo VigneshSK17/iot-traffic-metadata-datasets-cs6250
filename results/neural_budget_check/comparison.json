@@ -1,0 +1,32 @@
+{
+  "maximum_epochs": 30,
+  "early_stopping_patience": 2,
+  "selection": "known-product validation macro-F1 only",
+  "comparisons": [
+    {
+      "model": "cnn",
+      "epochs_completed": 6,
+      "best_epoch": 4,
+      "validation_macro_f1": 0.9875623159759718,
+      "test_macro_f1": 0.0563941528096041,
+      "same_source_split_membership": true,
+      "first_five_epochs_identical": true,
+      "test_metrics_identical": true
+    },
+    {
+      "model": "lstm",
+      "epochs_completed": 7,
+      "best_epoch": 5,
+      "validation_macro_f1": 0.9896055355155642,
+      "test_macro_f1": 0.1916726786123964,
+      "same_source_split_membership": true,
+      "first_five_epochs_identical": true,
+      "test_metrics_identical": true
+    }
+  ],
+  "code_sha256": {
+    "followup/experiment.py": "30554372f6a2f8c51317045926c48821ccb15101a82bfa078959ce2de259df7d",
+    "models/lstm.py": "bf473e0ab290302bd25c38af4df0d96a1455a50bcd399ee5949d70e79053d71c",
+    "models/cnn.py": "de8216b65398a699dd1bcf2b8d3e9fb8ee7206f0e2285639a6ec94a21917ef62"
+  }
+}

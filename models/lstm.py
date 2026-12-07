@@ -113,10 +113,10 @@ def make_batch(flows, endpoints, shuffle_rng, device):
 
 
 class FlowLSTM(nn.Module):
-    def __init__(self, feature_count, class_count):
+    def __init__(self, feature_count, class_count, hidden_size=64):
         super().__init__()
-        self.lstm = nn.LSTM(feature_count, 64, batch_first=True)
-        self.head = nn.Linear(64, class_count)
+        self.lstm = nn.LSTM(feature_count, hidden_size, batch_first=True)
+        self.head = nn.Linear(hidden_size, class_count)
 
     def forward(self, features, lengths):
         states, _ = self.lstm(features)
@@ -156,7 +156,8 @@ def predict(model, flows, ids, shuffled, batch_size, device, seed):
 def train_model(train, validation, train_ids, val_ids, n_classes, mode, args, device, extra_ids=None, *, model_factory=FlowLSTM):
     torch.manual_seed(args.seed)
     model = model_factory(train.features.shape[1], n_classes).to(device)
-    optimizer = torch.optim.Adam(model.parameters(), lr=1e-3)
+    optimizer = torch.optim.Adam(model.parameters(), lr=getattr(args, 'learning_rate', 1e-3),
+                                 weight_decay=getattr(args, 'weight_decay', 0.0))
     criterion = nn.CrossEntropyLoss()
     batch_rng = np.random.default_rng(args.seed)
     shuffle_rng = np.random.default_rng(args.seed + 10) if mode == "shuffled" else None

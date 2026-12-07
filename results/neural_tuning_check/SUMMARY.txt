@@ -1,0 +1,59 @@
+Exploratory CNN/LSTM optimizer tuning
+
+UNSW unseen-product assignment 42; model seed 42. Original widths held fixed.
+Grid: Adam learning rates 0.0003, 0.001, 0.003 x weight decay 0, 0.0001.
+Six candidates per family; 12 validation-only trials. Batch size 256; maximum
+30 epochs; patience 2. Highest known-product validation macro-F1 selects each
+checkpoint and candidate. Both selections were frozen before any test inference.
+Only the two selected checkpoints were evaluated on test data; neither was retrained.
+No test score selects a candidate, threshold or checkpoint. Existing results unchanged.
+
+Model | Baseline validation F1 | Tuned validation F1 | Baseline unseen F1 | Tuned unseen F1
+cnn | 0.9876 | 0.9893 | 0.0564 | 0.0638
+lstm | 0.9896 | 0.9922 | 0.1917 | 0.0897
+
+Selected settings: CNN lr=0.003, weight_decay=0.0001;
+LSTM lr=0.001, weight_decay=0.0001.
+
+Presentation wording: We tested six learning-rate/regularization combinations
+per model, selecting on validation only. Validation improved slightly, but
+the selected CNN gained only 0.74 percentage points on unseen products,
+while the selected LSTM lost 10.19 points. This search did not close the gap.
+
+Limits: exploratory after earlier test inspection; one partition and model
+initialization; familiar-product validation; fixed early stopping and batch
+size. Width and optimizer were varied separately, not jointly optimized.
+This does not rule out gains from other tuning, representations or validation
+schemes. Do not claim that hyperparameter tuning never helps.
+
+All candidate validation results (test inference was not run for losing candidates):
+Model | LR | Weight decay | Best validation F1 | Best epoch | Epochs completed
+cnn | 0.0003 | 0 | 0.987409 | 8 | 10
+cnn | 0.0003 | 0.0001 | 0.987814 | 10 | 12
+cnn | 0.001 | 0 | 0.987562 | 4 | 6
+cnn | 0.001 | 0.0001 | 0.988803 | 7 | 9
+cnn | 0.003 | 0 | 0.988796 | 3 | 5
+cnn | 0.003 | 0.0001 | 0.989318 | 3 | 5
+lstm | 0.0003 | 0 | 0.985708 | 6 | 8
+lstm | 0.0003 | 0.0001 | 0.982811 | 5 | 7
+lstm | 0.001 | 0 | 0.989606 | 5 | 7
+lstm | 0.001 | 0.0001 | 0.992158 | 5 | 7
+lstm | 0.003 | 0 | 0.991155 | 2 | 4
+lstm | 0.003 | 0.0001 | 0.988154 | 3 | 5
+
+Verification: both original training histories reproduce exactly. Source,
+split and membership artifacts match baseline byte for byte. Training and
+validation arrays/endpoints match between tuning and final evaluation.
+Both prediction sets passed independent saved-prediction validation.
+All original input and baseline hashes are unchanged. 24 unit/integration
+tests passed, including deterministic validation-only candidate selection.
+
+Reproduce from repository root using a fresh output directory:
+.venv/bin/python -m followup.tune_neural --output results/neural_tuning_repeat
+.venv/bin/python tests/validate_followup.py results/neural_tuning_repeat
+.venv/bin/python -m unittest discover -s tests -v
+
+plan.json freezes the grid. trials.json contains validation-only histories.
+selection.json records the winners before test inference. comparison.json
+and runs/*/result.json hold final scores. provenance.json pins code, source
+and dependency versions; validation.json records independent metric checks.
