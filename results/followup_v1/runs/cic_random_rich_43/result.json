@@ -1,0 +1,369 @@
+{
+  "dataset": "cic",
+  "protocol": "random",
+  "features": "rich",
+  "model": "rf",
+  "pca": false,
+  "history": false,
+  "original_labels": false,
+  "assignment_seed": 43,
+  "model_seed": 42,
+  "numeric_features": [
+    "total_packets",
+    "total_bytes",
+    "avg_packet_size",
+    "gap_seconds",
+    "flow_duration_ms",
+    "out_packets",
+    "in_packets",
+    "out_bytes",
+    "in_bytes",
+    "out_size_mean",
+    "out_size_std",
+    "out_size_max",
+    "in_size_mean",
+    "in_size_std",
+    "in_size_max",
+    "out_iat_mean",
+    "out_iat_std",
+    "in_iat_mean",
+    "in_iat_std",
+    "out_packet_fraction",
+    "out_byte_fraction",
+    "out_initial_window",
+    "in_initial_window",
+    "out_initial_header",
+    "in_initial_header"
+  ],
+  "categorical_features": [
+    "transport_protocol",
+    "src_service",
+    "dst_service"
+  ],
+  "settings": {
+    "rf_trees": 100,
+    "rf_max_depth": null,
+    "threads": 4,
+    "train_per_category_limit": 20000,
+    "validation_per_category_limit": 4000,
+    "history_length": 20,
+    "neural_epochs": 5,
+    "neural_batch_size": 256,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "rf_missing_values": "training_median_and_indicators"
+  },
+  "categories": [
+    "Camera",
+    "Smart Bulb",
+    "Smart Hub",
+    "Smart Plug",
+    "Smart Speaker"
+  ],
+  "feature_quality": {
+    "total_packets": {
+      "missing_or_invalid": 0,
+      "minimum": 1.0,
+      "maximum": 187878.0
+    },
+    "total_bytes": {
+      "missing_or_invalid": 0,
+      "minimum": 32.0,
+      "maximum": 227452922.0
+    },
+    "avg_packet_size": {
+      "missing_or_invalid": 0,
+      "minimum": 32.0,
+      "maximum": 1352.7727272727273
+    },
+    "gap_seconds": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 39.758969069
+    },
+    "flow_duration_ms": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 59999.186992645264
+    },
+    "out_packets": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 35070.0
+    },
+    "in_packets": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 152808.0
+    },
+    "out_bytes": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 8673706.0
+    },
+    "in_bytes": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 225627225.0
+    },
+    "out_size_mean": {
+      "missing_or_invalid": 2500,
+      "minimum": 32.0,
+      "maximum": 1461.7407407407406
+    },
+    "out_size_std": {
+      "missing_or_invalid": 2500,
+      "minimum": 0.0,
+      "maximum": 693.8405981371144
+    },
+    "out_size_max": {
+      "missing_or_invalid": 2500,
+      "minimum": 32.0,
+      "maximum": 1500.0
+    },
+    "in_size_mean": {
+      "missing_or_invalid": 2005,
+      "minimum": 36.0,
+      "maximum": 1500.0
+    },
+    "in_size_std": {
+      "missing_or_invalid": 2005,
+      "minimum": 0.0,
+      "maximum": 701.9131989704202
+    },
+    "in_size_max": {
+      "missing_or_invalid": 2005,
+      "minimum": 36.0,
+      "maximum": 1500.0
+    },
+    "out_iat_mean": {
+      "missing_or_invalid": 6278,
+      "minimum": 0.0,
+      "maximum": 59.98995494842529
+    },
+    "out_iat_std": {
+      "missing_or_invalid": 6278,
+      "minimum": 0.0,
+      "maximum": 24.535307320710654
+    },
+    "in_iat_mean": {
+      "missing_or_invalid": 6800,
+      "minimum": 1.1920928955078125e-05,
+      "maximum": 59.98634195327759
+    },
+    "in_iat_std": {
+      "missing_or_invalid": 6800,
+      "minimum": 0.0,
+      "maximum": 24.536185404110523
+    },
+    "out_packet_fraction": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "out_byte_fraction": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 1.0
+    },
+    "out_initial_window": {
+      "missing_or_invalid": 7942,
+      "minimum": 2920.0,
+      "maximum": 65535.0
+    },
+    "in_initial_window": {
+      "missing_or_invalid": 8021,
+      "minimum": 1428.0,
+      "maximum": 65535.0
+    },
+    "out_initial_header": {
+      "missing_or_invalid": 7942,
+      "minimum": 24.0,
+      "maximum": 40.0
+    },
+    "in_initial_header": {
+      "missing_or_invalid": 8021,
+      "minimum": 24.0,
+      "maximum": 40.0
+    }
+  },
+  "record": {
+    "macro_f1": 0.8252240440484441,
+    "accuracy": 0.836864406779661,
+    "per_category": {
+      "Camera": {
+        "precision": 0.8268608414239482,
+        "recall": 0.8322475570032574,
+        "f1": 0.8295454545454546,
+        "support": 614
+      },
+      "Smart Bulb": {
+        "precision": 0.84,
+        "recall": 0.7636363636363637,
+        "f1": 0.8,
+        "support": 165
+      },
+      "Smart Hub": {
+        "precision": 0.7902439024390244,
+        "recall": 0.7232142857142857,
+        "f1": 0.7552447552447552,
+        "support": 224
+      },
+      "Smart Plug": {
+        "precision": 0.90625,
+        "recall": 0.8446601941747572,
+        "f1": 0.8743718592964824,
+        "support": 103
+      },
+      "Smart Speaker": {
+        "precision": 0.8473748473748474,
+        "recall": 0.887468030690537,
+        "f1": 0.8669581511555278,
+        "support": 782
+      }
+    },
+    "confusion_matrix": [
+      [
+        511,
+        5,
+        21,
+        2,
+        75
+      ],
+      [
+        18,
+        126,
+        2,
+        4,
+        15
+      ],
+      [
+        32,
+        4,
+        162,
+        0,
+        26
+      ],
+      [
+        4,
+        3,
+        0,
+        87,
+        9
+      ],
+      [
+        53,
+        12,
+        20,
+        3,
+        694
+      ]
+    ]
+  },
+  "observation_60s": {
+    "macro_f1": 0.9203204237482486,
+    "accuracy": 0.9163265306122449,
+    "per_category": {
+      "Camera": {
+        "precision": 0.930379746835443,
+        "recall": 0.8909090909090909,
+        "f1": 0.9102167182662538,
+        "support": 165
+      },
+      "Smart Bulb": {
+        "precision": 0.9583333333333334,
+        "recall": 0.9387755102040817,
+        "f1": 0.9484536082474226,
+        "support": 49
+      },
+      "Smart Hub": {
+        "precision": 0.9142857142857143,
+        "recall": 0.8888888888888888,
+        "f1": 0.9014084507042254,
+        "support": 36
+      },
+      "Smart Plug": {
+        "precision": 0.9583333333333334,
+        "recall": 0.9078947368421053,
+        "f1": 0.9324324324324325,
+        "support": 76
+      },
+      "Smart Speaker": {
+        "precision": 0.8757062146892656,
+        "recall": 0.9451219512195121,
+        "f1": 0.9090909090909091,
+        "support": 164
+      }
+    },
+    "confusion_matrix": [
+      [
+        147,
+        0,
+        3,
+        1,
+        14
+      ],
+      [
+        0,
+        46,
+        0,
+        1,
+        2
+      ],
+      [
+        2,
+        0,
+        32,
+        0,
+        2
+      ],
+      [
+        1,
+        2,
+        0,
+        69,
+        4
+      ],
+      [
+        8,
+        0,
+        0,
+        1,
+        155
+      ]
+    ]
+  },
+  "neural_training": null,
+  "seconds": 0.5094582920428365,
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "polars": "2.2.0",
+    "scikit-learn": "1.9.1",
+    "torch": "2.15.0",
+    "dpkt": "1.9.8"
+  },
+  "limitations": [
+    "Exploratory follow-up after inspecting earlier test results.",
+    "Observation scores average probabilities over available records; not fixed-latency packet streaming.",
+    "UNSW directional labels refer to flow source/destination, not verified device-relative direction.",
+    "UNSW payload-byte and CIC IP-byte features have different semantics; no cross-dataset pooling."
+  ],
+  "top_features": {
+    "numeric__gap_seconds": 0.2127047160097638,
+    "numeric__flow_duration_ms": 0.10771450597883851,
+    "numeric__avg_packet_size": 0.04810709354229967,
+    "numeric__total_bytes": 0.04233706339849991,
+    "numeric__in_size_mean": 0.04051697210443781,
+    "numeric__in_size_max": 0.036846733562845936,
+    "categorical__dst_service_443": 0.03549133450371683,
+    "numeric__out_size_max": 0.03505914399252487,
+    "numeric__in_bytes": 0.034277571276138084,
+    "numeric__out_bytes": 0.03353559992385526,
+    "numeric__out_size_mean": 0.03329118225733087,
+    "numeric__out_iat_mean": 0.02768515849210668,
+    "numeric__out_byte_fraction": 0.025387572734517912,
+    "numeric__out_initial_window": 0.02401863459226991,
+    "numeric__in_iat_mean": 0.022230960279833935
+  }
+}

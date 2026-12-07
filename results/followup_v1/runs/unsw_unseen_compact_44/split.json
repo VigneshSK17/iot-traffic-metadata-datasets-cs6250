@@ -1,0 +1,92 @@
+{
+  "protocol": "unseen",
+  "assignment_seed": 44,
+  "categories": [
+    "Camera",
+    "Doorbell",
+    "Smart Hub",
+    "Smart Plug",
+    "Smart Speaker"
+  ],
+  "excluded_categories": [
+    "Air Quality Sensor",
+    "Blood Pressure Monitor",
+    "Motion Sensor",
+    "Photo Frame",
+    "Printer",
+    "Sleep Sensor",
+    "Smart Bulb",
+    "Smart Scale",
+    "Smart Toy",
+    "Smoke Detector",
+    "Weather Station"
+  ],
+  "purged_boundary_records": 7258,
+  "held_out_products": {
+    "Camera": "unsw_samsung_camera",
+    "Doorbell": "unsw_ring_doorbell",
+    "Smart Hub": "unsw_samsung_smartthings",
+    "Smart Plug": "unsw_ihome",
+    "Smart Speaker": "unsw_triby_speaker"
+  },
+  "counts": {
+    "test": {
+      "Camera": 379719,
+      "Doorbell": 1100,
+      "Smart Hub": 42762,
+      "Smart Plug": 60302,
+      "Smart Speaker": 51471
+    },
+    "train": {
+      "Camera": 356170,
+      "Doorbell": 904099,
+      "Smart Hub": 241271,
+      "Smart Plug": 400811,
+      "Smart Speaker": 194945
+    },
+    "validation": {
+      "Camera": 89620,
+      "Doorbell": 226346,
+      "Smart Hub": 60392,
+      "Smart Plug": 100663,
+      "Smart Speaker": 49123
+    }
+  },
+  "validation_limitation": "Validation contains known training products; settings fixed in advance.",
+  "train_endpoint_counts": {
+    "Camera": 20000,
+    "Doorbell": 20000,
+    "Smart Hub": 20000,
+    "Smart Plug": 20000,
+    "Smart Speaker": 20000,
+    "Air Quality Sensor": 0,
+    "Blood Pressure Monitor": 0,
+    "Motion Sensor": 0,
+    "Photo Frame": 0,
+    "Printer": 0,
+    "Sleep Sensor": 0,
+    "Smart Bulb": 0,
+    "Smart Scale": 0,
+    "Smart Toy": 0,
+    "Smoke Detector": 0,
+    "Weather Station": 0
+  },
+  "validation_endpoint_counts": {
+    "Camera": 4000,
+    "Doorbell": 4000,
+    "Smart Hub": 4000,
+    "Smart Plug": 4000,
+    "Smart Speaker": 4000,
+    "Air Quality Sensor": 0,
+    "Blood Pressure Monitor": 0,
+    "Motion Sensor": 0,
+    "Photo Frame": 0,
+    "Printer": 0,
+    "Sleep Sensor": 0,
+    "Smart Bulb": 0,
+    "Smart Scale": 0,
+    "Smart Toy": 0,
+    "Smoke Detector": 0,
+    "Weather Station": 0
+  }
+}

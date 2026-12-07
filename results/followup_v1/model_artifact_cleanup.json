@@ -1,0 +1,256 @@
+{
+  "scope": "Authorized removal of regenerable v1 model artifacts only",
+  "files": [
+    {
+      "path": "results/followup_v1/runs/cic_future_compact_42/model.joblib",
+      "bytes": 23997027,
+      "sha256": "a301c685cf7aa95b8004d4b22d7efb7e79e9ee7859aac3dea11b7b6361289b8e"
+    },
+    {
+      "path": "results/followup_v1/runs/cic_future_compact_43/model.joblib",
+      "bytes": 23997027,
+      "sha256": "a301c685cf7aa95b8004d4b22d7efb7e79e9ee7859aac3dea11b7b6361289b8e"
+    },
+    {
+      "path": "results/followup_v1/runs/cic_future_compact_44/model.joblib",
+      "bytes": 23997027,
+      "sha256": "a301c685cf7aa95b8004d4b22d7efb7e79e9ee7859aac3dea11b7b6361289b8e"
+    },
+    {
+      "path": "results/followup_v1/runs/cic_future_rich_42/model.joblib",
+      "bytes": 18826291,
+      "sha256": "62713f53638822335f1d57f30305524bbaf8331f796ff60fc3430320494edd4f"
+    },
+    {
+      "path": "results/followup_v1/runs/cic_future_rich_42_pca/model.joblib",
+      "bytes": 17796851,
+      "sha256": "ad8d7928804e6f60bb0f6e0e25590f3ebacc968972d02e4d5b8c537b712122d3"
+    },
+    {
+      "path": "results/followup_v1/runs/cic_future_rich_43/model.joblib",
+      "bytes": 18826291,
+      "sha256": "62713f53638822335f1d57f30305524bbaf8331f796ff60fc3430320494edd4f"
+    },
+    {
+      "path": "results/followup_v1/runs/cic_future_rich_44/model.joblib",
+      "bytes": 18826291,
+      "sha256": "62713f53638822335f1d57f30305524bbaf8331f796ff60fc3430320494edd4f"
+    },
+    {
+      "path": "results/followup_v1/runs/cic_legacy_audit_random_legacy_42/model.joblib",
+      "bytes": 9366762,
+      "sha256": "4a4d9698bdf6e346c0bb807b42850600e2943fb321cd0bf6bd9ac66bed510f68"
+    },
+    {
+      "path": "results/followup_v1/runs/cic_legacy_audit_random_no_identifiers_42/model.joblib",
+      "bytes": 16834282,
+      "sha256": "e0e1ba86f558ad667ef4f94db3d071ac270f00768c9c8323a7c0555f93400c4e"
+    },
+    {
+      "path": "results/followup_v1/runs/cic_legacy_audit_random_rich_42/model.joblib",
+      "bytes": 35293203,
+      "sha256": "3b3a244573c2c652abb55fea6016830c7b7ac40ec6f294d86f662e2b122e925b"
+    },
+    {
+      "path": "results/followup_v1/runs/cic_random_compact_42/model.joblib",
+      "bytes": 25659363,
+      "sha256": "dc51d9871c4a8542cafc5e1b99b56e8e402738cffa8b34e569fcefa4cc362c0f"
+    },
+    {
+      "path": "results/followup_v1/runs/cic_random_compact_43/model.joblib",
+      "bytes": 25544963,
+      "sha256": "dcf70a3d4998fa4838bce7d5b4e2797c630ce60e5245881969a0fb08dd1e6ec8"
+    },
+    {
+      "path": "results/followup_v1/runs/cic_random_compact_44/model.joblib",
+      "bytes": 25969491,
+      "sha256": "74768ec71ca74bca479e45c1ee9796732e3cf4f53ce05f6f38f80ddff0fe1b87"
+    },
+    {
+      "path": "results/followup_v1/runs/cic_random_rich_42/model.joblib",
+      "bytes": 19983187,
+      "sha256": "98a4e8121d33f7dad614dbf74dafa5ea803d4b42e2c1679260e81096467f32cc"
+    },
+    {
+      "path": "results/followup_v1/runs/cic_random_rich_43/model.joblib",
+      "bytes": 19886675,
+      "sha256": "1cb2d8b9dc474fa78c20ea5dce5a62a306a112126db2477a0de9971bc544510f"
+    },
+    {
+      "path": "results/followup_v1/runs/cic_random_rich_44/model.joblib",
+      "bytes": 20475315,
+      "sha256": "a1466e34a9adf748ffb2f018d69757e096a7dda200b3392724eca8e9d1d12f2f"
+    },
+    {
+      "path": "results/followup_v1/runs/cic_unseen_compact_42/model.joblib",
+      "bytes": 24967971,
+      "sha256": "08e8c7ccd8a152bddad2bb9837850e538a08157b0432d67e4bd93be86f595df3"
+    },
+    {
+      "path": "results/followup_v1/runs/cic_unseen_compact_43/model.joblib",
+      "bytes": 22719475,
+      "sha256": "bf5619a6bd2912f2a1d69533a75dfc27563e48e3a63336e4647c637eda4eb645"
+    },
+    {
+      "path": "results/followup_v1/runs/cic_unseen_compact_44/model.joblib",
+      "bytes": 24660963,
+      "sha256": "2aa72320f4f314ce8ae77709bdb3e3af55b5f3c087ac5f1809f23bad1689b9c9"
+    },
+    {
+      "path": "results/followup_v1/runs/cic_unseen_rich_42/model.joblib",
+      "bytes": 18721875,
+      "sha256": "ac0e83cb50e931f2ac1ee1378adca5ddcac464378f5bfa03ae2c47b7102a2203"
+    },
+    {
+      "path": "results/followup_v1/runs/cic_unseen_rich_42_original_labels/model.joblib",
+      "bytes": 22130491,
+      "sha256": "7e5b0fce8ee1cae037041dce40fadb324475af9490a661c945bad7b9d424949b"
+    },
+    {
+      "path": "results/followup_v1/runs/cic_unseen_rich_42_pca/model.joblib",
+      "bytes": 17889827,
+      "sha256": "e6e58e9cbb085004badb84d869277f27b63bd8eea76a09525aff77bc5d293fe0"
+    },
+    {
+      "path": "results/followup_v1/runs/cic_unseen_rich_43/model.joblib",
+      "bytes": 16969891,
+      "sha256": "af63893c576749443d1864db16689a25de27785e2e1b3b4c43d5fcf608c4d9fd"
+    },
+    {
+      "path": "results/followup_v1/runs/cic_unseen_rich_44/model.joblib",
+      "bytes": 18539251,
+      "sha256": "60ce813d3e890f086a9ea574b8563749411ce9e03b1303f7437473694e7c9306"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_future_compact_42/model.joblib",
+      "bytes": 186425539,
+      "sha256": "5e5842d43fb4503d2db6f3d4148dd9167240859a0603c6629160f850e47c478d"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_future_compact_43/model.joblib",
+      "bytes": 186425539,
+      "sha256": "5e5842d43fb4503d2db6f3d4148dd9167240859a0603c6629160f850e47c478d"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_future_compact_44/model.joblib",
+      "bytes": 186425539,
+      "sha256": "5e5842d43fb4503d2db6f3d4148dd9167240859a0603c6629160f850e47c478d"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_future_rich_42/model.joblib",
+      "bytes": 154722611,
+      "sha256": "afdd2825f045e5eaed8cfe84ea39e4e8e6a8ea5285755fb885b47786feab229a"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_future_rich_42_pca/model.joblib",
+      "bytes": 164998195,
+      "sha256": "2be42454849558e8701940b295d86d356d7766503ee9576a8e21f2d1ba525f96"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_future_rich_43/model.joblib",
+      "bytes": 154722611,
+      "sha256": "afdd2825f045e5eaed8cfe84ea39e4e8e6a8ea5285755fb885b47786feab229a"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_future_rich_44/model.joblib",
+      "bytes": 154722611,
+      "sha256": "afdd2825f045e5eaed8cfe84ea39e4e8e6a8ea5285755fb885b47786feab229a"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_random_compact_42/model.joblib",
+      "bytes": 228496467,
+      "sha256": "6aa940fd6347ebd915ebbcd97a7a54998e79b1f03a3b98d2c3f80f232c7223ad"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_random_compact_43/model.joblib",
+      "bytes": 228435107,
+      "sha256": "0061988ab2413122e816e56b3f4434507099aedd5120fd52036ecbc3acc19e8d"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_random_compact_44/model.joblib",
+      "bytes": 226298099,
+      "sha256": "47e20f53147b9a61a3def1c54fc8d7dac945c1fa97d696b6ba14f11e82d156fc"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_random_rich_42/model.joblib",
+      "bytes": 185107059,
+      "sha256": "5973f196581517c3dbbeb4bca9c30bfc23b4e153c8599912a4e85d50934d8c44"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_random_rich_43/model.joblib",
+      "bytes": 184324755,
+      "sha256": "16a84707cc76838fca5bf905496e189a03db1d644ba48badc74338f07f53602a"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_random_rich_44/model.joblib",
+      "bytes": 184360947,
+      "sha256": "80dd5e5f77984a1c67d9a413e33c26a290b8d47ebf015fb413a08d739159825c"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_unseen_compact_42/model.joblib",
+      "bytes": 170053059,
+      "sha256": "b734bfc28580c73aaced61b34c886b89b53a1c694c482190b6316af14d833d02"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_unseen_compact_43/model.joblib",
+      "bytes": 170543283,
+      "sha256": "3f4f7da4871cbc916ff44bc7dea3fa3707ba8763fee14b87bc2629757b8dc548"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_unseen_compact_44/model.joblib",
+      "bytes": 202384771,
+      "sha256": "c20f17cbfaa335142cc956fd791e42667441a5507c4bbbc2c01c6fa82b576ddd"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_unseen_rich_42/model.joblib",
+      "bytes": 161742835,
+      "sha256": "84456ad0c483057f317f18d26e91f6c22b1d71fe15f6a3cda6db405e0379a625"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_unseen_rich_42_cnn/ordered.pt",
+      "bytes": 58005,
+      "sha256": "c3a254d86fad11e6ee45ecff166394402c89adfbb74348eca38d74973640f8a9"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_unseen_rich_42_cnn/preprocessing.joblib",
+      "bytes": 5837,
+      "sha256": "56cb0c411959b47a10a606afe3d57ffcae9d1185e836464e72cd1f5a51c4577f"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_unseen_rich_42_history/model.joblib",
+      "bytes": 4667010,
+      "sha256": "97664c7564c43db9a62a5b5e9a36d6c94a2828bc123eec4fe49b19e0eb12ffed"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_unseen_rich_42_lstm/ordered.pt",
+      "bytes": 125845,
+      "sha256": "fc8274f7838125286991a0843229246168dd4f51f6397f0514d96d05068797bb"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_unseen_rich_42_lstm/preprocessing.joblib",
+      "bytes": 5837,
+      "sha256": "56cb0c411959b47a10a606afe3d57ffcae9d1185e836464e72cd1f5a51c4577f"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_unseen_rich_42_original_labels/model.joblib",
+      "bytes": 290499899,
+      "sha256": "652c8534dfc17defe5aa404e1e754ca3ca16caa696e4875d397f819578f3cf54"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_unseen_rich_42_pca/model.joblib",
+      "bytes": 164311043,
+      "sha256": "85cea021d8eed14a348a64b66c7531960d735cef4e181ecd5bb4a4a4b253c5f1"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_unseen_rich_43/model.joblib",
+      "bytes": 161732003,
+      "sha256": "d21bce8a5d4388c8b25416b21f8bff84be3977fa89f26161bd77db6b90fd8bca"
+    },
+    {
+      "path": "results/followup_v1/runs/unsw_unseen_rich_44/model.joblib",
+      "bytes": 166641219,
+      "sha256": "81d849483c8b076b44e084b8e3fc71fe57fa1f3a06005e64ef42a826437ff061"
+    }
+  ],
+  "bytes": 4430115515
+}

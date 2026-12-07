@@ -1,0 +1,181 @@
+{
+  "source_sha256": "5dff1f6ddae937160507acbdb3b3db350f351e826743dcb99ac087e5678243fb",
+  "source_rows": 10090,
+  "invalid_timestamp_or_interval_rows": 0,
+  "devices": [
+    {
+      "device_id": "cic_echodot1",
+      "device_type": "Smart Speaker",
+      "category": "Smart Speaker",
+      "product_group": "cic_echodot"
+    },
+    {
+      "device_id": "cic_echodot2",
+      "device_type": "Smart Speaker",
+      "category": "Smart Speaker",
+      "product_group": "cic_echodot"
+    },
+    {
+      "device_id": "cic_echospot",
+      "device_type": "Smart Speaker",
+      "category": "Smart Speaker",
+      "product_group": "cic_echospot"
+    },
+    {
+      "device_id": "cic_echostudio",
+      "device_type": "Smart Speaker",
+      "category": "Smart Speaker",
+      "product_group": "cic_echostudio"
+    },
+    {
+      "device_id": "cic_nestmini",
+      "device_type": "Smart Speaker",
+      "category": "Smart Speaker",
+      "product_group": "cic_nestmini"
+    },
+    {
+      "device_id": "cic_sonosone",
+      "device_type": "Smart Speaker",
+      "category": "Smart Speaker",
+      "product_group": "cic_sonosone"
+    },
+    {
+      "device_id": "cic_amcrestcam",
+      "device_type": "IP Camera",
+      "category": "Camera",
+      "product_group": "cic_amcrestcam"
+    },
+    {
+      "device_id": "cic_arlobasestationcam",
+      "device_type": "Smart Hub",
+      "category": "Smart Hub",
+      "product_group": "cic_arlobasestationcam"
+    },
+    {
+      "device_id": "cic_arloqcam",
+      "device_type": "Smart Camera",
+      "category": "Camera",
+      "product_group": "cic_arloqcam"
+    },
+    {
+      "device_id": "cic_boruncam",
+      "device_type": "IP Camera",
+      "category": "Camera",
+      "product_group": "cic_boruncam"
+    },
+    {
+      "device_id": "cic_dlinkcam",
+      "device_type": "IP Camera",
+      "category": "Camera",
+      "product_group": "cic_dlinkcam"
+    },
+    {
+      "device_id": "cic_heimvisioncam",
+      "device_type": "IP Camera",
+      "category": "Camera",
+      "product_group": "cic_heimvisioncam"
+    },
+    {
+      "device_id": "cic_homeeyecam",
+      "device_type": "IP Camera",
+      "category": "Camera",
+      "product_group": "cic_homeeyecam"
+    },
+    {
+      "device_id": "cic_luohecam",
+      "device_type": "IP Camera",
+      "category": "Camera",
+      "product_group": "cic_luohecam"
+    },
+    {
+      "device_id": "cic_nestcam",
+      "device_type": "Smart Camera",
+      "category": "Camera",
+      "product_group": "cic_nestcam"
+    },
+    {
+      "device_id": "cic_netatmocam",
+      "device_type": "Smart Camera",
+      "category": "Camera",
+      "product_group": "cic_netatmocam"
+    },
+    {
+      "device_id": "cic_simcam",
+      "device_type": "Smart Camera",
+      "category": "Camera",
+      "product_group": "cic_simcam"
+    },
+    {
+      "device_id": "cic_amazonplug",
+      "device_type": "Smart Plug",
+      "category": "Smart Plug",
+      "product_group": "cic_amazonplug"
+    },
+    {
+      "device_id": "cic_atomicoffeemaker",
+      "device_type": "Coffee Maker",
+      "category": "Coffee Maker",
+      "product_group": "cic_atomicoffeemaker"
+    },
+    {
+      "device_id": "cic_eufyhomebase",
+      "device_type": "Smart Hub",
+      "category": "Smart Hub",
+      "product_group": "cic_eufyhomebase"
+    },
+    {
+      "device_id": "cic_globelamp",
+      "device_type": "Smart Bulb",
+      "category": "Smart Bulb",
+      "product_group": "cic_globelamp"
+    },
+    {
+      "device_id": "cic_heimvisionlamp",
+      "device_type": "Smart Bulb",
+      "category": "Smart Bulb",
+      "product_group": "cic_heimvisionlamp"
+    },
+    {
+      "device_id": "cic_philipshue",
+      "device_type": "Smart Bulb",
+      "category": "Smart Bulb",
+      "product_group": "cic_philipshue"
+    },
+    {
+      "device_id": "cic_roomba",
+      "device_type": "Robot Vacuum",
+      "category": "Robot Vacuum",
+      "product_group": "cic_roomba"
+    },
+    {
+      "device_id": "cic_smartboard",
+      "device_type": "Smart Board",
+      "category": "Smart Board",
+      "product_group": "cic_smartboard"
+    },
+    {
+      "device_id": "cic_teckin1",
+      "device_type": "Smart Plug",
+      "category": "Smart Plug",
+      "product_group": "cic_teckin"
+    },
+    {
+      "device_id": "cic_teckin2",
+      "device_type": "Smart Plug",
+      "category": "Smart Plug",
+      "product_group": "cic_teckin"
+    },
+    {
+      "device_id": "cic_yutron1",
+      "device_type": "Smart Plug",
+      "category": "Smart Plug",
+      "product_group": "cic_yutron"
+    },
+    {
+      "device_id": "cic_yutron2",
+      "device_type": "Smart Plug",
+      "category": "Smart Plug",
+      "product_group": "cic_yutron"
+    }
+  ]
+}

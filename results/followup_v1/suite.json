@@ -1,0 +1,415 @@
+{
+  "schema_version": 1,
+  "inputs": {
+    "/Users/sameerjivangikar/Desktop/College/Fourth Year/Networking/iot-traffic-metadata-datasets-cs6250/processed/followup_v1/cic/flows.parquet": "5dff1f6ddae937160507acbdb3b3db350f351e826743dcb99ac087e5678243fb",
+    "/Users/sameerjivangikar/Desktop/College/Fourth Year/Networking/iot-traffic-metadata-datasets-cs6250/processed/unsw_iot_dataset.parquet": "81cdd98252475d68cbadaebac9042e2ea9fc73639f2dd38f2114b8954c8705a3",
+    "/Users/sameerjivangikar/Desktop/College/Fourth Year/Networking/iot-traffic-metadata-datasets-cs6250/processed/cic_iot_dataset2022.parquet": "fe42c53e4090a60aca6217e45b152fe98a3dcaf397eaded56ea54762beea6524"
+  },
+  "jobs": [
+    {
+      "name": "cic_legacy_audit_random_legacy_42",
+      "dataset": "cic_legacy",
+      "input": "processed/cic_iot_dataset2022.parquet",
+      "protocol": "audit_random",
+      "features": "legacy",
+      "seed": 42
+    },
+    {
+      "name": "cic_legacy_audit_random_no_identifiers_42",
+      "dataset": "cic_legacy",
+      "input": "processed/cic_iot_dataset2022.parquet",
+      "protocol": "audit_random",
+      "features": "no_identifiers",
+      "seed": 42
+    },
+    {
+      "name": "cic_legacy_audit_random_rich_42",
+      "dataset": "cic_legacy",
+      "input": "processed/cic_iot_dataset2022.parquet",
+      "protocol": "audit_random",
+      "features": "rich",
+      "seed": 42
+    },
+    {
+      "name": "unsw_random_compact_42",
+      "dataset": "unsw",
+      "input": "processed/unsw_iot_dataset.parquet",
+      "protocol": "random",
+      "features": "compact",
+      "seed": 42
+    },
+    {
+      "name": "unsw_random_rich_42",
+      "dataset": "unsw",
+      "input": "processed/unsw_iot_dataset.parquet",
+      "protocol": "random",
+      "features": "rich",
+      "seed": 42
+    },
+    {
+      "name": "unsw_future_compact_42",
+      "dataset": "unsw",
+      "input": "processed/unsw_iot_dataset.parquet",
+      "protocol": "future",
+      "features": "compact",
+      "seed": 42
+    },
+    {
+      "name": "unsw_future_rich_42",
+      "dataset": "unsw",
+      "input": "processed/unsw_iot_dataset.parquet",
+      "protocol": "future",
+      "features": "rich",
+      "seed": 42
+    },
+    {
+      "name": "unsw_unseen_compact_42",
+      "dataset": "unsw",
+      "input": "processed/unsw_iot_dataset.parquet",
+      "protocol": "unseen",
+      "features": "compact",
+      "seed": 42
+    },
+    {
+      "name": "unsw_unseen_rich_42",
+      "dataset": "unsw",
+      "input": "processed/unsw_iot_dataset.parquet",
+      "protocol": "unseen",
+      "features": "rich",
+      "seed": 42
+    },
+    {
+      "name": "cic_random_compact_42",
+      "dataset": "cic",
+      "input": "processed/followup_v1/cic/flows.parquet",
+      "protocol": "random",
+      "features": "compact",
+      "seed": 42
+    },
+    {
+      "name": "cic_random_rich_42",
+      "dataset": "cic",
+      "input": "processed/followup_v1/cic/flows.parquet",
+      "protocol": "random",
+      "features": "rich",
+      "seed": 42
+    },
+    {
+      "name": "cic_future_compact_42",
+      "dataset": "cic",
+      "input": "processed/followup_v1/cic/flows.parquet",
+      "protocol": "future",
+      "features": "compact",
+      "seed": 42
+    },
+    {
+      "name": "cic_future_rich_42",
+      "dataset": "cic",
+      "input": "processed/followup_v1/cic/flows.parquet",
+      "protocol": "future",
+      "features": "rich",
+      "seed": 42
+    },
+    {
+      "name": "cic_unseen_compact_42",
+      "dataset": "cic",
+      "input": "processed/followup_v1/cic/flows.parquet",
+      "protocol": "unseen",
+      "features": "compact",
+      "seed": 42
+    },
+    {
+      "name": "cic_unseen_rich_42",
+      "dataset": "cic",
+      "input": "processed/followup_v1/cic/flows.parquet",
+      "protocol": "unseen",
+      "features": "rich",
+      "seed": 42
+    },
+    {
+      "name": "unsw_random_compact_43",
+      "dataset": "unsw",
+      "input": "processed/unsw_iot_dataset.parquet",
+      "protocol": "random",
+      "features": "compact",
+      "seed": 43
+    },
+    {
+      "name": "unsw_random_rich_43",
+      "dataset": "unsw",
+      "input": "processed/unsw_iot_dataset.parquet",
+      "protocol": "random",
+      "features": "rich",
+      "seed": 43
+    },
+    {
+      "name": "unsw_future_compact_43",
+      "dataset": "unsw",
+      "input": "processed/unsw_iot_dataset.parquet",
+      "protocol": "future",
+      "features": "compact",
+      "seed": 43
+    },
+    {
+      "name": "unsw_future_rich_43",
+      "dataset": "unsw",
+      "input": "processed/unsw_iot_dataset.parquet",
+      "protocol": "future",
+      "features": "rich",
+      "seed": 43
+    },
+    {
+      "name": "unsw_unseen_compact_43",
+      "dataset": "unsw",
+      "input": "processed/unsw_iot_dataset.parquet",
+      "protocol": "unseen",
+      "features": "compact",
+      "seed": 43
+    },
+    {
+      "name": "unsw_unseen_rich_43",
+      "dataset": "unsw",
+      "input": "processed/unsw_iot_dataset.parquet",
+      "protocol": "unseen",
+      "features": "rich",
+      "seed": 43
+    },
+    {
+      "name": "cic_random_compact_43",
+      "dataset": "cic",
+      "input": "processed/followup_v1/cic/flows.parquet",
+      "protocol": "random",
+      "features": "compact",
+      "seed": 43
+    },
+    {
+      "name": "cic_random_rich_43",
+      "dataset": "cic",
+      "input": "processed/followup_v1/cic/flows.parquet",
+      "protocol": "random",
+      "features": "rich",
+      "seed": 43
+    },
+    {
+      "name": "cic_future_compact_43",
+      "dataset": "cic",
+      "input": "processed/followup_v1/cic/flows.parquet",
+      "protocol": "future",
+      "features": "compact",
+      "seed": 43
+    },
+    {
+      "name": "cic_future_rich_43",
+      "dataset": "cic",
+      "input": "processed/followup_v1/cic/flows.parquet",
+      "protocol": "future",
+      "features": "rich",
+      "seed": 43
+    },
+    {
+      "name": "cic_unseen_compact_43",
+      "dataset": "cic",
+      "input": "processed/followup_v1/cic/flows.parquet",
+      "protocol": "unseen",
+      "features": "compact",
+      "seed": 43
+    },
+    {
+      "name": "cic_unseen_rich_43",
+      "dataset": "cic",
+      "input": "processed/followup_v1/cic/flows.parquet",
+      "protocol": "unseen",
+      "features": "rich",
+      "seed": 43
+    },
+    {
+      "name": "unsw_random_compact_44",
+      "dataset": "unsw",
+      "input": "processed/unsw_iot_dataset.parquet",
+      "protocol": "random",
+      "features": "compact",
+      "seed": 44
+    },
+    {
+      "name": "unsw_random_rich_44",
+      "dataset": "unsw",
+      "input": "processed/unsw_iot_dataset.parquet",
+      "protocol": "random",
+      "features": "rich",
+      "seed": 44
+    },
+    {
+      "name": "unsw_future_compact_44",
+      "dataset": "unsw",
+      "input": "processed/unsw_iot_dataset.parquet",
+      "protocol": "future",
+      "features": "compact",
+      "seed": 44
+    },
+    {
+      "name": "unsw_future_rich_44",
+      "dataset": "unsw",
+      "input": "processed/unsw_iot_dataset.parquet",
+      "protocol": "future",
+      "features": "rich",
+      "seed": 44
+    },
+    {
+      "name": "unsw_unseen_compact_44",
+      "dataset": "unsw",
+      "input": "processed/unsw_iot_dataset.parquet",
+      "protocol": "unseen",
+      "features": "compact",
+      "seed": 44
+    },
+    {
+      "name": "unsw_unseen_rich_44",
+      "dataset": "unsw",
+      "input": "processed/unsw_iot_dataset.parquet",
+      "protocol": "unseen",
+      "features": "rich",
+      "seed": 44
+    },
+    {
+      "name": "cic_random_compact_44",
+      "dataset": "cic",
+      "input": "processed/followup_v1/cic/flows.parquet",
+      "protocol": "random",
+      "features": "compact",
+      "seed": 44
+    },
+    {
+      "name": "cic_random_rich_44",
+      "dataset": "cic",
+      "input": "processed/followup_v1/cic/flows.parquet",
+      "protocol": "random",
+      "features": "rich",
+      "seed": 44
+    },
+    {
+      "name": "cic_future_compact_44",
+      "dataset": "cic",
+      "input": "processed/followup_v1/cic/flows.parquet",
+      "protocol": "future",
+      "features": "compact",
+      "seed": 44
+    },
+    {
+      "name": "cic_future_rich_44",
+      "dataset": "cic",
+      "input": "processed/followup_v1/cic/flows.parquet",
+      "protocol": "future",
+      "features": "rich",
+      "seed": 44
+    },
+    {
+      "name": "cic_unseen_compact_44",
+      "dataset": "cic",
+      "input": "processed/followup_v1/cic/flows.parquet",
+      "protocol": "unseen",
+      "features": "compact",
+      "seed": 44
+    },
+    {
+      "name": "cic_unseen_rich_44",
+      "dataset": "cic",
+      "input": "processed/followup_v1/cic/flows.parquet",
+      "protocol": "unseen",
+      "features": "rich",
+      "seed": 44
+    },
+    {
+      "name": "unsw_future_rich_42_pca",
+      "dataset": "unsw",
+      "input": "processed/unsw_iot_dataset.parquet",
+      "protocol": "future",
+      "features": "rich",
+      "seed": 42,
+      "pca": true
+    },
+    {
+      "name": "unsw_unseen_rich_42_pca",
+      "dataset": "unsw",
+      "input": "processed/unsw_iot_dataset.parquet",
+      "protocol": "unseen",
+      "features": "rich",
+      "seed": 42,
+      "pca": true
+    },
+    {
+      "name": "unsw_unseen_rich_42_original_labels",
+      "dataset": "unsw",
+      "input": "processed/unsw_iot_dataset.parquet",
+      "protocol": "unseen",
+      "features": "rich",
+      "seed": 42,
+      "original_labels": true
+    },
+    {
+      "name": "cic_future_rich_42_pca",
+      "dataset": "cic",
+      "input": "processed/followup_v1/cic/flows.parquet",
+      "protocol": "future",
+      "features": "rich",
+      "seed": 42,
+      "pca": true
+    },
+    {
+      "name": "cic_unseen_rich_42_pca",
+      "dataset": "cic",
+      "input": "processed/followup_v1/cic/flows.parquet",
+      "protocol": "unseen",
+      "features": "rich",
+      "seed": 42,
+      "pca": true
+    },
+    {
+      "name": "cic_unseen_rich_42_original_labels",
+      "dataset": "cic",
+      "input": "processed/followup_v1/cic/flows.parquet",
+      "protocol": "unseen",
+      "features": "rich",
+      "seed": 42,
+      "original_labels": true
+    },
+    {
+      "name": "unsw_unseen_rich_42_history",
+      "dataset": "unsw",
+      "input": "processed/unsw_iot_dataset.parquet",
+      "protocol": "unseen",
+      "features": "rich",
+      "seed": 42,
+      "history": true
+    },
+    {
+      "name": "unsw_unseen_rich_42_cnn",
+      "dataset": "unsw",
+      "input": "processed/unsw_iot_dataset.parquet",
+      "protocol": "unseen",
+      "features": "rich",
+      "seed": 42,
+      "model": "cnn"
+    },
+    {
+      "name": "unsw_unseen_rich_42_lstm",
+      "dataset": "unsw",
+      "input": "processed/unsw_iot_dataset.parquet",
+      "protocol": "unseen",
+      "features": "rich",
+      "seed": 42,
+      "model": "lstm"
+    }
+  ],
+  "code_hashes": {
+    "followup/__init__.py": "3e9ab3c7f4e720d0da4195007f6edad10e5d043a889d1ab72bf7e6ad36aa8c6a",
+    "followup/data.py": "4829373f94c99ec6ae76b7d01120860f3b0b018999e8d1ae813df6391325f8b9",
+    "followup/experiment.py": "1f41dc83b059dceeb8008bcd1aa359c61d649b89aad88b3193e93268e5c44442",
+    "followup/packets.py": "bdf8280c3d526101971458398bdf8ed0b2f7666bf72798a3facf99e60daa4172",
+    "followup/suite.py": "3f07cf6f16eccd0ad6526cfb8bf5c96c7ec6cc79825dcedee42408eb74792233"
+  },
+  "train_per_category": 20000,
+  "validation_per_category": 4000,
+  "model_seed": 42,
+  "rf_trees": 100,
+  "neural_epochs": 5
+}

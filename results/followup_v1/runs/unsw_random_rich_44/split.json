@@ -1,0 +1,86 @@
+{
+  "protocol": "random",
+  "assignment_seed": 44,
+  "categories": [
+    "Camera",
+    "Doorbell",
+    "Smart Hub",
+    "Smart Plug",
+    "Smart Speaker"
+  ],
+  "excluded_categories": [
+    "Air Quality Sensor",
+    "Blood Pressure Monitor",
+    "Motion Sensor",
+    "Photo Frame",
+    "Printer",
+    "Sleep Sensor",
+    "Smart Bulb",
+    "Smart Scale",
+    "Smart Toy",
+    "Smoke Detector",
+    "Weather Station"
+  ],
+  "purged_boundary_records": 0,
+  "held_out_products": {},
+  "counts": {
+    "test": {
+      "Camera": 165561,
+      "Doorbell": 226566,
+      "Smart Hub": 68944,
+      "Smart Plug": 112723,
+      "Smart Speaker": 59417
+    },
+    "train": {
+      "Camera": 496682,
+      "Doorbell": 679697,
+      "Smart Hub": 206833,
+      "Smart Plug": 338168,
+      "Smart Speaker": 178251
+    },
+    "validation": {
+      "Camera": 165560,
+      "Doorbell": 226566,
+      "Smart Hub": 68945,
+      "Smart Plug": 112722,
+      "Smart Speaker": 59417
+    }
+  },
+  "validation_limitation": "Validation contains known training products; settings fixed in advance.",
+  "train_endpoint_counts": {
+    "Camera": 20000,
+    "Doorbell": 20000,
+    "Smart Hub": 20000,
+    "Smart Plug": 20000,
+    "Smart Speaker": 20000,
+    "Air Quality Sensor": 0,
+    "Blood Pressure Monitor": 0,
+    "Motion Sensor": 0,
+    "Photo Frame": 0,
+    "Printer": 0,
+    "Sleep Sensor": 0,
+    "Smart Bulb": 0,
+    "Smart Scale": 0,
+    "Smart Toy": 0,
+    "Smoke Detector": 0,
+    "Weather Station": 0
+  },
+  "validation_endpoint_counts": {
+    "Camera": 4000,
+    "Doorbell": 4000,
+    "Smart Hub": 4000,
+    "Smart Plug": 4000,
+    "Smart Speaker": 4000,
+    "Air Quality Sensor": 0,
+    "Blood Pressure Monitor": 0,
+    "Motion Sensor": 0,
+    "Photo Frame": 0,
+    "Printer": 0,
+    "Sleep Sensor": 0,
+    "Smart Bulb": 0,
+    "Smart Scale": 0,
+    "Smart Toy": 0,
+    "Smoke Detector": 0,
+    "Weather Station": 0
+  }
+}

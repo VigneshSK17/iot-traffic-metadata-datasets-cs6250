@@ -1,0 +1,99 @@
+{
+  "protocol": "unseen",
+  "assignment_seed": 42,
+  "categories": [
+    "Doorbell",
+    "IP Camera",
+    "Smart Camera",
+    "Smart Hub",
+    "Smart Plug",
+    "Smart Speaker"
+  ],
+  "excluded_categories": [
+    "Air Quality Sensor",
+    "Blood Pressure Monitor",
+    "Motion Sensor",
+    "Photo Frame",
+    "Printer",
+    "Sleep Sensor",
+    "Smart Bulb",
+    "Smart Scale",
+    "Smart Toy",
+    "Smoke Detector",
+    "Weather Station"
+  ],
+  "purged_boundary_records": 6373,
+  "held_out_products": {
+    "Doorbell": "unsw_ring_doorbell",
+    "IP Camera": "unsw_tp_link_camera",
+    "Smart Camera": "unsw_withings_baby_monitor",
+    "Smart Hub": "unsw_samsung_smartthings",
+    "Smart Plug": "unsw_ihome",
+    "Smart Speaker": "unsw_amazon_echo"
+  },
+  "counts": {
+    "test": {
+      "Doorbell": 1100,
+      "IP Camera": 47964,
+      "Smart Camera": 11241,
+      "Smart Hub": 42762,
+      "Smart Plug": 60302,
+      "Smart Speaker": 245614
+    },
+    "train": {
+      "Doorbell": 904099,
+      "IP Camera": 355421,
+      "Smart Camera": 256887,
+      "Smart Hub": 241271,
+      "Smart Plug": 400811,
+      "Smart Speaker": 40789
+    },
+    "validation": {
+      "Doorbell": 226346,
+      "IP Camera": 88976,
+      "Smart Camera": 64746,
+      "Smart Hub": 60392,
+      "Smart Plug": 100663,
+      "Smart Speaker": 10295
+    }
+  },
+  "validation_limitation": "Validation contains known training products; settings fixed in advance.",
+  "train_endpoint_counts": {
+    "Doorbell": 20000,
+    "IP Camera": 20000,
+    "Smart Camera": 20000,
+    "Smart Hub": 20000,
+    "Smart Plug": 20000,
+    "Smart Speaker": 20000,
+    "Air Quality Sensor": 0,
+    "Blood Pressure Monitor": 0,
+    "Motion Sensor": 0,
+    "Photo Frame": 0,
+    "Printer": 0,
+    "Sleep Sensor": 0,
+    "Smart Bulb": 0,
+    "Smart Scale": 0,
+    "Smart Toy": 0,
+    "Smoke Detector": 0,
+    "Weather Station": 0
+  },
+  "validation_endpoint_counts": {
+    "Doorbell": 4000,
+    "IP Camera": 4000,
+    "Smart Camera": 4000,
+    "Smart Hub": 4000,
+    "Smart Plug": 4000,
+    "Smart Speaker": 4000,
+    "Air Quality Sensor": 0,
+    "Blood Pressure Monitor": 0,
+    "Motion Sensor": 0,
+    "Photo Frame": 0,
+    "Printer": 0,
+    "Sleep Sensor": 0,
+    "Smart Bulb": 0,
+    "Smart Scale": 0,
+    "Smart Toy": 0,
+    "Smoke Detector": 0,
+    "Weather Station": 0
+  }
+}

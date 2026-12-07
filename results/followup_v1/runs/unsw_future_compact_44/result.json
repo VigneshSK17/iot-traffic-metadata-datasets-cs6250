@@ -1,0 +1,243 @@
+{
+  "dataset": "unsw",
+  "protocol": "future",
+  "features": "compact",
+  "model": "rf",
+  "pca": false,
+  "history": false,
+  "original_labels": false,
+  "assignment_seed": 44,
+  "model_seed": 42,
+  "numeric_features": [
+    "total_packets",
+    "total_bytes",
+    "avg_packet_size",
+    "gap_seconds"
+  ],
+  "categorical_features": [
+    "transport_protocol",
+    "src_service",
+    "dst_service"
+  ],
+  "settings": {
+    "rf_trees": 100,
+    "rf_max_depth": null,
+    "threads": 4,
+    "train_per_category_limit": 20000,
+    "validation_per_category_limit": 4000,
+    "history_length": 20,
+    "neural_epochs": 5,
+    "neural_batch_size": 256,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "rf_missing_values": "training_median_and_indicators"
+  },
+  "categories": [
+    "Camera",
+    "Doorbell",
+    "Smart Hub",
+    "Smart Plug",
+    "Smart Speaker"
+  ],
+  "feature_quality": {
+    "total_packets": {
+      "missing_or_invalid": 0,
+      "minimum": 1.0,
+      "maximum": 67938.0
+    },
+    "total_bytes": {
+      "missing_or_invalid": 0,
+      "minimum": 1.0,
+      "maximum": 98070327.0
+    },
+    "avg_packet_size": {
+      "missing_or_invalid": 0,
+      "minimum": 1.0,
+      "maximum": 1460.0
+    },
+    "gap_seconds": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 599.999967
+    }
+  },
+  "record": {
+    "macro_f1": 0.7511516259479506,
+    "accuracy": 0.742835394501411,
+    "per_category": {
+      "Camera": {
+        "precision": 0.6326540276878877,
+        "recall": 0.7262085960716098,
+        "f1": 0.6762108033778482,
+        "support": 165564
+      },
+      "Doorbell": {
+        "precision": 0.9110801578999081,
+        "recall": 0.6957619413327684,
+        "f1": 0.7889946369626639,
+        "support": 226566
+      },
+      "Smart Hub": {
+        "precision": 0.8425350148195502,
+        "recall": 0.8411052288055697,
+        "f1": 0.8418195147089778,
+        "support": 68945
+      },
+      "Smart Plug": {
+        "precision": 0.6673574322218759,
+        "recall": 0.7599269011035804,
+        "f1": 0.7106402747590052,
+        "support": 112724
+      },
+      "Smart Speaker": {
+        "precision": 0.6695906031989693,
+        "recall": 0.8222087582887341,
+        "f1": 0.7380928999312579,
+        "support": 59418
+      }
+    },
+    "confusion_matrix": [
+      [
+        120234,
+        10206,
+        1770,
+        31445,
+        1909
+      ],
+      [
+        39348,
+        157636,
+        2073,
+        10751,
+        16758
+      ],
+      [
+        5424,
+        37,
+        57990,
+        79,
+        5415
+      ],
+      [
+        23436,
+        3316,
+        285,
+        85662,
+        25
+      ],
+      [
+        1605,
+        1826,
+        6710,
+        423,
+        48854
+      ]
+    ]
+  },
+  "observation_60s": {
+    "macro_f1": 0.8379731554205871,
+    "accuracy": 0.8446133053010962,
+    "per_category": {
+      "Camera": {
+        "precision": 0.8392192881745121,
+        "recall": 0.8224369167991838,
+        "f1": 0.8307433533106536,
+        "support": 66658
+      },
+      "Doorbell": {
+        "precision": 0.9595200421940928,
+        "recall": 0.9332837428820602,
+        "f1": 0.9462200608535095,
+        "support": 38986
+      },
+      "Smart Hub": {
+        "precision": 0.7736466962049702,
+        "recall": 0.8042455191749274,
+        "f1": 0.7886494182335902,
+        "support": 9987
+      },
+      "Smart Plug": {
+        "precision": 0.6730908063655482,
+        "recall": 0.7700373455903476,
+        "f1": 0.7183077361113437,
+        "support": 27848
+      },
+      "Smart Speaker": {
+        "precision": 0.9492591357377674,
+        "recall": 0.8664115498347539,
+        "f1": 0.9059452085938388,
+        "support": 22996
+      }
+    },
+    "confusion_matrix": [
+      [
+        54822,
+        850,
+        438,
+        9999,
+        549
+      ],
+      [
+        2444,
+        36385,
+        1,
+        96,
+        60
+      ],
+      [
+        1499,
+        0,
+        8032,
+        0,
+        456
+      ],
+      [
+        6155,
+        150,
+        99,
+        21444,
+        0
+      ],
+      [
+        405,
+        535,
+        1812,
+        320,
+        19924
+      ]
+    ]
+  },
+  "neural_training": null,
+  "seconds": 35.224059832980856,
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "polars": "2.2.0",
+    "scikit-learn": "1.9.1",
+    "torch": "2.15.0",
+    "dpkt": "1.9.8"
+  },
+  "limitations": [
+    "Exploratory follow-up after inspecting earlier test results.",
+    "Observation scores average probabilities over available records; not fixed-latency packet streaming.",
+    "UNSW directional labels refer to flow source/destination, not verified device-relative direction.",
+    "UNSW payload-byte and CIC IP-byte features have different semantics; no cross-dataset pooling."
+  ],
+  "top_features": {
+    "numeric__gap_seconds": 0.2756422581181278,
+    "numeric__total_bytes": 0.18893556807241602,
+    "numeric__avg_packet_size": 0.14728835290509656,
+    "numeric__total_packets": 0.11238541428321747,
+    "categorical__dst_service_443": 0.04069763711314119,
+    "categorical__dst_service_80": 0.028995693360062302,
+    "categorical__dst_service_ephemeral": 0.027997603998896208,
+    "categorical__transport_protocol_UDP": 0.026659267068283463,
+    "categorical__dst_service_123": 0.026141439311560294,
+    "categorical__transport_protocol_TCP": 0.017678439580702452,
+    "categorical__transport_protocol_OTHER": 0.017328718314117232,
+    "categorical__src_service_missing": 0.01724273573810736,
+    "categorical__dst_service_registered": 0.015545009815469907,
+    "categorical__dst_service_53": 0.012815222352632685,
+    "categorical__dst_service_missing": 0.010940238376838048
+  }
+}

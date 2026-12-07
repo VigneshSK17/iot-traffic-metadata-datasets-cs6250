@@ -1,0 +1,435 @@
+{
+  "dataset": "cic_legacy",
+  "protocol": "audit_random",
+  "features": "rich",
+  "model": "rf",
+  "pca": false,
+  "history": false,
+  "original_labels": false,
+  "assignment_seed": 42,
+  "model_seed": 42,
+  "numeric_features": [
+    "total_packets",
+    "total_bytes",
+    "avg_packet_size",
+    "gap_seconds",
+    "flow_duration_ms",
+    "packet_rate"
+  ],
+  "categorical_features": [
+    "transport_protocol",
+    "src_service",
+    "dst_service"
+  ],
+  "settings": {
+    "rf_trees": 100,
+    "rf_max_depth": null,
+    "threads": 4,
+    "train_per_category_limit": 0,
+    "validation_per_category_limit": 4000,
+    "history_length": 20,
+    "neural_epochs": 5,
+    "neural_batch_size": 256,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "rf_missing_values": "training_median_and_indicators"
+  },
+  "categories": [
+    "Coffee Maker",
+    "IP Camera",
+    "Robot Vacuum",
+    "Smart Board",
+    "Smart Bulb",
+    "Smart Camera",
+    "Smart Hub",
+    "Smart Plug",
+    "Smart Speaker"
+  ],
+  "feature_quality": {
+    "total_packets": {
+      "missing_or_invalid": 0,
+      "minimum": 1.0,
+      "maximum": 20.0
+    },
+    "total_bytes": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 30000.0
+    },
+    "avg_packet_size": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 1500.0
+    },
+    "gap_seconds": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 36.475601
+    },
+    "flow_duration_ms": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 263812.2351169586
+    },
+    "packet_rate": {
+      "missing_or_invalid": 1809,
+      "minimum": 0.06443977093201615,
+      "maximum": 118149.40845070423
+    }
+  },
+  "record": {
+    "macro_f1": 0.8379405851305045,
+    "accuracy": 0.9064817800709448,
+    "per_category": {
+      "Coffee Maker": {
+        "precision": 0.85,
+        "recall": 0.9444444444444444,
+        "f1": 0.8947368421052632,
+        "support": 18
+      },
+      "IP Camera": {
+        "precision": 0.944996180290298,
+        "recall": 0.9537393986121819,
+        "f1": 0.9493476592478894,
+        "support": 1297
+      },
+      "Robot Vacuum": {
+        "precision": 0.8823529411764706,
+        "recall": 0.6521739130434783,
+        "f1": 0.75,
+        "support": 23
+      },
+      "Smart Board": {
+        "precision": 1.0,
+        "recall": 0.4444444444444444,
+        "f1": 0.6153846153846154,
+        "support": 9
+      },
+      "Smart Bulb": {
+        "precision": 0.865546218487395,
+        "recall": 0.8046875,
+        "f1": 0.8340080971659919,
+        "support": 128
+      },
+      "Smart Camera": {
+        "precision": 0.9185185185185185,
+        "recall": 0.9207920792079208,
+        "f1": 0.9196538936959209,
+        "support": 808
+      },
+      "Smart Hub": {
+        "precision": 0.7935323383084577,
+        "recall": 0.7705314009661836,
+        "f1": 0.7818627450980392,
+        "support": 414
+      },
+      "Smart Plug": {
+        "precision": 0.9058823529411765,
+        "recall": 0.875,
+        "f1": 0.8901734104046243,
+        "support": 88
+      },
+      "Smart Speaker": {
+        "precision": 0.8805970149253731,
+        "recall": 0.9335443037974683,
+        "f1": 0.9062980030721967,
+        "support": 316
+      }
+    },
+    "confusion_matrix": [
+      [
+        17,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        1237,
+        2,
+        0,
+        6,
+        7,
+        33,
+        0,
+        12
+      ],
+      [
+        0,
+        2,
+        15,
+        0,
+        2,
+        0,
+        1,
+        1,
+        2
+      ],
+      [
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        0,
+        0,
+        5
+      ],
+      [
+        1,
+        7,
+        0,
+        0,
+        103,
+        0,
+        3,
+        5,
+        9
+      ],
+      [
+        0,
+        18,
+        0,
+        0,
+        0,
+        744,
+        42,
+        0,
+        4
+      ],
+      [
+        0,
+        35,
+        0,
+        0,
+        0,
+        56,
+        319,
+        0,
+        4
+      ],
+      [
+        1,
+        1,
+        0,
+        0,
+        3,
+        0,
+        2,
+        77,
+        4
+      ],
+      [
+        1,
+        9,
+        0,
+        0,
+        4,
+        3,
+        2,
+        2,
+        295
+      ]
+    ]
+  },
+  "observation_60s": {
+    "macro_f1": 0.8577721385432778,
+    "accuracy": 0.8895833333333333,
+    "per_category": {
+      "Coffee Maker": {
+        "precision": 0.8125,
+        "recall": 0.9285714285714286,
+        "f1": 0.8666666666666667,
+        "support": 14
+      },
+      "IP Camera": {
+        "precision": 0.8706896551724138,
+        "recall": 0.9439252336448598,
+        "f1": 0.905829596412556,
+        "support": 107
+      },
+      "Robot Vacuum": {
+        "precision": 1.0,
+        "recall": 0.6842105263157895,
+        "f1": 0.8125,
+        "support": 19
+      },
+      "Smart Board": {
+        "precision": 1.0,
+        "recall": 0.5,
+        "f1": 0.6666666666666666,
+        "support": 4
+      },
+      "Smart Bulb": {
+        "precision": 0.9066666666666666,
+        "recall": 0.8095238095238095,
+        "f1": 0.8553459119496856,
+        "support": 84
+      },
+      "Smart Camera": {
+        "precision": 0.9361702127659575,
+        "recall": 0.8979591836734694,
+        "f1": 0.9166666666666666,
+        "support": 49
+      },
+      "Smart Hub": {
+        "precision": 0.9166666666666666,
+        "recall": 0.868421052631579,
+        "f1": 0.8918918918918919,
+        "support": 38
+      },
+      "Smart Plug": {
+        "precision": 0.9027777777777778,
+        "recall": 0.9285714285714286,
+        "f1": 0.9154929577464789,
+        "support": 70
+      },
+      "Smart Speaker": {
+        "precision": 0.8543689320388349,
+        "recall": 0.9263157894736842,
+        "f1": 0.8888888888888888,
+        "support": 95
+      }
+    },
+    "confusion_matrix": [
+      [
+        13,
+        0,
+        0,
+        0,
+        1,
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        101,
+        0,
+        0,
+        1,
+        0,
+        1,
+        0,
+        4
+      ],
+      [
+        0,
+        2,
+        13,
+        0,
+        2,
+        0,
+        0,
+        1,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        0,
+        0,
+        2
+      ],
+      [
+        1,
+        3,
+        0,
+        0,
+        68,
+        0,
+        1,
+        5,
+        6
+      ],
+      [
+        0,
+        4,
+        0,
+        0,
+        0,
+        44,
+        1,
+        0,
+        0
+      ],
+      [
+        0,
+        3,
+        0,
+        0,
+        0,
+        2,
+        33,
+        0,
+        0
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        2,
+        0,
+        0,
+        65,
+        2
+      ],
+      [
+        1,
+        3,
+        0,
+        0,
+        1,
+        1,
+        0,
+        1,
+        88
+      ]
+    ]
+  },
+  "neural_training": null,
+  "seconds": 0.6499998751096427,
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "polars": "2.2.0",
+    "scikit-learn": "1.9.1",
+    "torch": "2.15.0",
+    "dpkt": "1.9.8"
+  },
+  "limitations": [
+    "Exploratory follow-up after inspecting earlier test results.",
+    "Observation scores average probabilities over available records; not fixed-latency packet streaming.",
+    "UNSW directional labels refer to flow source/destination, not verified device-relative direction.",
+    "UNSW payload-byte and CIC IP-byte features have different semantics; no cross-dataset pooling."
+  ],
+  "top_features": {
+    "numeric__total_bytes": 0.14356090205665378,
+    "numeric__avg_packet_size": 0.13838392260278742,
+    "numeric__packet_rate": 0.13661039694135288,
+    "numeric__flow_duration_ms": 0.11895960579772116,
+    "numeric__gap_seconds": 0.10677094521162109,
+    "categorical__transport_protocol_TCP": 0.05678996840936858,
+    "numeric__total_packets": 0.04590475271315142,
+    "categorical__src_service_registered": 0.04476967063740434,
+    "categorical__transport_protocol_UDP": 0.04009049438780339,
+    "categorical__src_service_ephemeral": 0.03988990122675494,
+    "categorical__dst_service_registered": 0.03046036980904432,
+    "categorical__dst_service_ephemeral": 0.028791796258324412,
+    "categorical__dst_service_443": 0.024074514170338283,
+    "categorical__src_service_443": 0.018781271432545595,
+    "categorical__dst_service_53": 0.0044883153228082165
+  }
+}

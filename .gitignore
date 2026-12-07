@@ -7,3 +7,12 @@ UNSW_IoT/
 cic_iot_dataset2022/
 
 .venv/
+
+# Regenerable follow-up datasets, predictions, and fitted models.
+processed/followup_*/
+results/followup_*/runs/**/*.parquet
+results/followup_*/runs/**/*.joblib
+results/followup_*/runs/**/*.pt
+results/followup_*/*.log
+results/followup_dev/
+**/__pycache__/

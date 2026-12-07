@@ -1,0 +1,176 @@
+{
+  "source_sha256": "81cdd98252475d68cbadaebac9042e2ea9fc73639f2dd38f2114b8954c8705a3",
+  "source_rows": 4944041,
+  "invalid_timestamp_or_interval_rows": 18124,
+  "field_definitions": {
+    "source": "https://datadryad.org/dataset/doi:10.5061/dryad.w0vt4b94b",
+    "flowDuration_and_interarrival_units": "seconds",
+    "payload_size_units": "bytes",
+    "direction": "initiator (src) / responder (dst)",
+    "cleaned_flow_duration_ms": "flowDuration * 1000"
+  },
+  "devices": [
+    {
+      "device_id": "unsw_amazon_echo",
+      "device_type": "Smart Speaker",
+      "category": "Smart Speaker",
+      "product_group": "unsw_amazon_echo"
+    },
+    {
+      "device_id": "unsw_august_doorbell",
+      "device_type": "Doorbell",
+      "category": "Doorbell",
+      "product_group": "unsw_august_doorbell"
+    },
+    {
+      "device_id": "unsw_awair_air_quality",
+      "device_type": "Air Quality Sensor",
+      "category": "Air Quality Sensor",
+      "product_group": "unsw_awair_air_quality"
+    },
+    {
+      "device_id": "unsw_belkin_camera",
+      "device_type": "IP Camera",
+      "category": "IP Camera",
+      "product_group": "unsw_belkin_camera"
+    },
+    {
+      "device_id": "unsw_belkin_wemo_motion_sensor",
+      "device_type": "Motion Sensor",
+      "category": "Motion Sensor",
+      "product_group": "unsw_belkin_wemo_motion_sensor"
+    },
+    {
+      "device_id": "unsw_belkin_wemo_switch",
+      "device_type": "Smart Plug",
+      "category": "Smart Plug",
+      "product_group": "unsw_belkin_wemo_switch"
+    },
+    {
+      "device_id": "unsw_blipcare_bp_meter",
+      "device_type": "Blood Pressure Monitor",
+      "category": "Blood Pressure Monitor",
+      "product_group": "unsw_blipcare_bp_meter"
+    },
+    {
+      "device_id": "unsw_canary_camera",
+      "device_type": "Smart Camera",
+      "category": "Smart Camera",
+      "product_group": "unsw_canary_camera"
+    },
+    {
+      "device_id": "unsw_hp_printer",
+      "device_type": "Printer",
+      "category": "Printer",
+      "product_group": "unsw_hp_printer"
+    },
+    {
+      "device_id": "unsw_hello_barbie",
+      "device_type": "Smart Toy",
+      "category": "Smart Toy",
+      "product_group": "unsw_hello_barbie"
+    },
+    {
+      "device_id": "unsw_lifx_bulb",
+      "device_type": "Smart Bulb",
+      "category": "Smart Bulb",
+      "product_group": "unsw_lifx_bulb"
+    },
+    {
+      "device_id": "unsw_nest_dropcam",
+      "device_type": "Smart Camera",
+      "category": "Smart Camera",
+      "product_group": "unsw_nest_dropcam"
+    },
+    {
+      "device_id": "unsw_nest_protect",
+      "device_type": "Smoke Detector",
+      "category": "Smoke Detector",
+      "product_group": "unsw_nest_protect"
+    },
+    {
+      "device_id": "unsw_netatmo_weather_station",
+      "device_type": "Weather Station",
+      "category": "Weather Station",
+      "product_group": "unsw_netatmo_weather_station"
+    },
+    {
+      "device_id": "unsw_netatmo_welcome",
+      "device_type": "Smart Camera",
+      "category": "Smart Camera",
+      "product_group": "unsw_netatmo_welcome"
+    },
+    {
+      "device_id": "unsw_philips_hue",
+      "device_type": "Smart Hub",
+      "category": "Smart Hub",
+      "product_group": "unsw_philips_hue"
+    },
+    {
+      "device_id": "unsw_pix_star_photo_frame",
+      "device_type": "Photo Frame",
+      "category": "Photo Frame",
+      "product_group": "unsw_pix_star_photo_frame"
+    },
+    {
+      "device_id": "unsw_ring_doorbell",
+      "device_type": "Doorbell",
+      "category": "Doorbell",
+      "product_group": "unsw_ring_doorbell"
+    },
+    {
+      "device_id": "unsw_samsung_camera",
+      "device_type": "IP Camera",
+      "category": "IP Camera",
+      "product_group": "unsw_samsung_camera"
+    },
+    {
+      "device_id": "unsw_samsung_smartthings",
+      "device_type": "Smart Hub",
+      "category": "Smart Hub",
+      "product_group": "unsw_samsung_smartthings"
+    },
+    {
+      "device_id": "unsw_tp_link_camera",
+      "device_type": "IP Camera",
+      "category": "IP Camera",
+      "product_group": "unsw_tp_link_camera"
+    },
+    {
+      "device_id": "unsw_tp_link_smart_plug",
+      "device_type": "Smart Plug",
+      "category": "Smart Plug",
+      "product_group": "unsw_tp_link_smart_plug"
+    },
+    {
+      "device_id": "unsw_triby_speaker",
+      "device_type": "Smart Speaker",
+      "category": "Smart Speaker",
+      "product_group": "unsw_triby_speaker"
+    },
+    {
+      "device_id": "unsw_withings_baby_monitor",
+      "device_type": "Smart Camera",
+      "category": "Smart Camera",
+      "product_group": "unsw_withings_baby_monitor"
+    },
+    {
+      "device_id": "unsw_withings_sleep_sensor",
+      "device_type": "Sleep Sensor",
+      "category": "Sleep Sensor",
+      "product_group": "unsw_withings_sleep_sensor"
+    },
+    {
+      "device_id": "unsw_withings_smart_scale",
+      "device_type": "Smart Scale",
+      "category": "Smart Scale",
+      "product_group": "unsw_withings_smart_scale"
+    },
+    {
+      "device_id": "unsw_ihome",
+      "device_type": "Smart Plug",
+      "category": "Smart Plug",
+      "product_group": "unsw_ihome"
+    }
+  ]
+}

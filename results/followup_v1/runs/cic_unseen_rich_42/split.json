@@ -1,0 +1,68 @@
+{
+  "protocol": "unseen",
+  "assignment_seed": 42,
+  "categories": [
+    "Camera",
+    "Smart Bulb",
+    "Smart Hub",
+    "Smart Plug",
+    "Smart Speaker"
+  ],
+  "excluded_categories": [
+    "Coffee Maker",
+    "Robot Vacuum",
+    "Smart Board"
+  ],
+  "purged_boundary_records": 28,
+  "held_out_products": {
+    "Camera": "cic_nestcam",
+    "Smart Bulb": "cic_globelamp",
+    "Smart Hub": "cic_eufyhomebase",
+    "Smart Plug": "cic_teckin",
+    "Smart Speaker": "cic_sonosone"
+  },
+  "counts": {
+    "test": {
+      "Camera": 77,
+      "Smart Bulb": 115,
+      "Smart Hub": 401,
+      "Smart Plug": 210,
+      "Smart Speaker": 608
+    },
+    "train": {
+      "Camera": 2367,
+      "Smart Bulb": 560,
+      "Smart Hub": 575,
+      "Smart Plug": 243,
+      "Smart Speaker": 2635
+    },
+    "validation": {
+      "Camera": 607,
+      "Smart Bulb": 142,
+      "Smart Hub": 144,
+      "Smart Plug": 62,
+      "Smart Speaker": 662
+    }
+  },
+  "validation_limitation": "Validation contains known training products; settings fixed in advance.",
+  "train_endpoint_counts": {
+    "Smart Speaker": 2635,
+    "Camera": 2367,
+    "Smart Hub": 575,
+    "Smart Bulb": 560,
+    "Smart Plug": 243,
+    "Coffee Maker": 0,
+    "Robot Vacuum": 0,
+    "Smart Board": 0
+  },
+  "validation_endpoint_counts": {
+    "Smart Speaker": 662,
+    "Camera": 607,
+    "Smart Hub": 144,
+    "Smart Bulb": 142,
+    "Smart Plug": 62,
+    "Coffee Maker": 0,
+    "Robot Vacuum": 0,
+    "Smart Board": 0
+  }
+}

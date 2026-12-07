@@ -1,0 +1,62 @@
+{
+  "protocol": "random",
+  "assignment_seed": 44,
+  "categories": [
+    "Camera",
+    "Smart Bulb",
+    "Smart Hub",
+    "Smart Plug",
+    "Smart Speaker"
+  ],
+  "excluded_categories": [
+    "Coffee Maker",
+    "Robot Vacuum",
+    "Smart Board"
+  ],
+  "purged_boundary_records": 0,
+  "held_out_products": {},
+  "counts": {
+    "test": {
+      "Camera": 614,
+      "Smart Bulb": 165,
+      "Smart Hub": 224,
+      "Smart Plug": 103,
+      "Smart Speaker": 782
+    },
+    "train": {
+      "Camera": 1842,
+      "Smart Bulb": 492,
+      "Smart Hub": 672,
+      "Smart Plug": 310,
+      "Smart Speaker": 2345
+    },
+    "validation": {
+      "Camera": 614,
+      "Smart Bulb": 164,
+      "Smart Hub": 224,
+      "Smart Plug": 103,
+      "Smart Speaker": 782
+    }
+  },
+  "validation_limitation": "Validation contains known training products; settings fixed in advance.",
+  "train_endpoint_counts": {
+    "Smart Speaker": 2345,
+    "Camera": 1842,
+    "Smart Hub": 672,
+    "Smart Bulb": 492,
+    "Smart Plug": 310,
+    "Coffee Maker": 0,
+    "Robot Vacuum": 0,
+    "Smart Board": 0
+  },
+  "validation_endpoint_counts": {
+    "Smart Speaker": 782,
+    "Camera": 614,
+    "Smart Hub": 224,
+    "Smart Bulb": 164,
+    "Smart Plug": 103,
+    "Coffee Maker": 0,
+    "Robot Vacuum": 0,
+    "Smart Board": 0
+  }
+}

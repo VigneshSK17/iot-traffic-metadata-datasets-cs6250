@@ -1,0 +1,357 @@
+{
+  "dataset": "unsw",
+  "protocol": "unseen",
+  "features": "rich",
+  "model": "rf",
+  "pca": false,
+  "history": false,
+  "original_labels": false,
+  "assignment_seed": 42,
+  "model_seed": 42,
+  "numeric_features": [
+    "total_packets",
+    "total_bytes",
+    "avg_packet_size",
+    "gap_seconds",
+    "flow_duration_ms",
+    "srcNumPackets",
+    "dstNumPackets",
+    "srcPayloadSize",
+    "dstPayloadSize",
+    "srcAvgPayloadSize",
+    "dstAvgPayloadSize",
+    "srcMaxPayloadSize",
+    "dstMaxPayloadSize",
+    "srcStdDevPayloadSize",
+    "dstStdDevPayloadSize",
+    "srcAvgInterarrivalTime",
+    "dstAvgInterarrivalTime",
+    "avgInterarrivalTime",
+    "srcStdDevInterarrivalTime",
+    "dstStdDevInterarrivalTime",
+    "stdDevInterarrivalTime",
+    "src_packet_fraction",
+    "src_byte_fraction"
+  ],
+  "categorical_features": [
+    "transport_protocol",
+    "src_service",
+    "dst_service"
+  ],
+  "settings": {
+    "rf_trees": 100,
+    "rf_max_depth": null,
+    "threads": 4,
+    "train_per_category_limit": 20000,
+    "validation_per_category_limit": 4000,
+    "history_length": 20,
+    "neural_epochs": 5,
+    "neural_batch_size": 256,
+    "optimizer": "Adam",
+    "learning_rate": 0.001,
+    "rf_missing_values": "training_median_and_indicators"
+  },
+  "categories": [
+    "Camera",
+    "Doorbell",
+    "Smart Hub",
+    "Smart Plug",
+    "Smart Speaker"
+  ],
+  "feature_quality": {
+    "total_packets": {
+      "missing_or_invalid": 0,
+      "minimum": 1.0,
+      "maximum": 67938.0
+    },
+    "total_bytes": {
+      "missing_or_invalid": 0,
+      "minimum": 1.0,
+      "maximum": 98070327.0
+    },
+    "avg_packet_size": {
+      "missing_or_invalid": 0,
+      "minimum": 1.0,
+      "maximum": 1460.0
+    },
+    "gap_seconds": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 599.999967
+    },
+    "flow_duration_ms": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 37802723000.0
+    },
+    "srcNumPackets": {
+      "missing_or_invalid": 0,
+      "minimum": 1.0,
+      "maximum": 42113.0
+    },
+    "dstNumPackets": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 67935.0
+    },
+    "srcPayloadSize": {
+      "missing_or_invalid": 0,
+      "minimum": 1.0,
+      "maximum": 55745506.0
+    },
+    "dstPayloadSize": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 98069776.0
+    },
+    "srcAvgPayloadSize": {
+      "missing_or_invalid": 0,
+      "minimum": 1.0,
+      "maximum": 1460.0
+    },
+    "dstAvgPayloadSize": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 1460.0
+    },
+    "srcMaxPayloadSize": {
+      "missing_or_invalid": 0,
+      "minimum": 1.0,
+      "maximum": 1460.0
+    },
+    "dstMaxPayloadSize": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 1460.0
+    },
+    "srcStdDevPayloadSize": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 696.856
+    },
+    "dstStdDevPayloadSize": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 703.463
+    },
+    "srcAvgInterarrivalTime": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 120000.0
+    },
+    "dstAvgInterarrivalTime": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 119921.0
+    },
+    "avgInterarrivalTime": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 28370628.0
+    },
+    "srcStdDevInterarrivalTime": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 59954.5
+    },
+    "dstStdDevInterarrivalTime": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 59822.5
+    },
+    "stdDevInterarrivalTime": {
+      "missing_or_invalid": 0,
+      "minimum": 0.0,
+      "maximum": 13227394.036
+    },
+    "src_packet_fraction": {
+      "missing_or_invalid": 0,
+      "minimum": 1.5959908709322183e-05,
+      "maximum": 1.0
+    },
+    "src_byte_fraction": {
+      "missing_or_invalid": 0,
+      "minimum": 1.7034578527196139e-06,
+      "maximum": 1.0
+    }
+  },
+  "record": {
+    "macro_f1": 0.1513162168285152,
+    "accuracy": 0.2497498378345762,
+    "per_category": {
+      "Camera": {
+        "precision": 0.046617671336593364,
+        "recall": 0.17073221582853806,
+        "f1": 0.07323802581978026,
+        "support": 47964
+      },
+      "Doorbell": {
+        "precision": 0.007468879668049793,
+        "recall": 0.10636363636363637,
+        "f1": 0.013957649865791828,
+        "support": 1100
+      },
+      "Smart Hub": {
+        "precision": 0.16900773776570405,
+        "recall": 0.3069781581778214,
+        "f1": 0.21799672847143226,
+        "support": 42762
+      },
+      "Smart Plug": {
+        "precision": 0.006756756756756757,
+        "recall": 0.003001558820602965,
+        "f1": 0.004156619588930991,
+        "support": 60302
+      },
+      "Smart Speaker": {
+        "precision": 0.7623167083517238,
+        "recall": 0.3164396166342309,
+        "f1": 0.44723206039664065,
+        "support": 245614
+      }
+    },
+    "confusion_matrix": [
+      [
+        8189,
+        3911,
+        3000,
+        24207,
+        8657
+      ],
+      [
+        940,
+        117,
+        28,
+        1,
+        14
+      ],
+      [
+        7946,
+        5006,
+        13127,
+        1320,
+        15363
+      ],
+      [
+        59777,
+        83,
+        62,
+        181,
+        199
+      ],
+      [
+        98811,
+        6548,
+        61454,
+        1079,
+        77722
+      ]
+    ]
+  },
+  "observation_60s": {
+    "macro_f1": 0.14200848869865318,
+    "accuracy": 0.1637428150174149,
+    "per_category": {
+      "Camera": {
+        "precision": 0.09473194196601753,
+        "recall": 0.20572872788542546,
+        "f1": 0.12972800679983001,
+        "support": 29675
+      },
+      "Doorbell": {
+        "precision": 0.0684931506849315,
+        "recall": 0.060851926977687626,
+        "f1": 0.0644468313641246,
+        "support": 493
+      },
+      "Smart Hub": {
+        "precision": 0.26485031636604023,
+        "recall": 0.6624151166223797,
+        "f1": 0.37840481691993727,
+        "support": 16935
+      },
+      "Smart Plug": {
+        "precision": 0.0010408860021650429,
+        "recall": 0.001242606491376311,
+        "f1": 0.0011328363957677232,
+        "support": 20119
+      },
+      "Smart Speaker": {
+        "precision": 0.6138949671772429,
+        "recall": 0.07667919371370004,
+        "f1": 0.13632995201360626,
+        "support": 73175
+      }
+    },
+    "confusion_matrix": [
+      [
+        6105,
+        10,
+        40,
+        23133,
+        387
+      ],
+      [
+        461,
+        30,
+        2,
+        0,
+        0
+      ],
+      [
+        1821,
+        42,
+        11218,
+        753,
+        3101
+      ],
+      [
+        19995,
+        37,
+        21,
+        25,
+        41
+      ],
+      [
+        36063,
+        319,
+        31075,
+        107,
+        5611
+      ]
+    ]
+  },
+  "neural_training": null,
+  "seconds": 33.44891337514855,
+  "versions": {
+    "numpy": "2.5.5",
+    "pandas": "3.1.2",
+    "polars": "2.2.0",
+    "scikit-learn": "1.9.1",
+    "torch": "2.15.0",
+    "dpkt": "1.9.8"
+  },
+  "limitations": [
+    "Exploratory follow-up after inspecting earlier test results.",
+    "Observation scores average probabilities over available records; not fixed-latency packet streaming.",
+    "UNSW directional labels refer to flow source/destination, not verified device-relative direction.",
+    "UNSW payload-byte and CIC IP-byte features have different semantics; no cross-dataset pooling."
+  ],
+  "top_features": {
+    "numeric__gap_seconds": 0.20834843650725676,
+    "numeric__dstMaxPayloadSize": 0.05813480528349199,
+    "numeric__dstPayloadSize": 0.05269066933783484,
+    "numeric__srcMaxPayloadSize": 0.04692022686459706,
+    "numeric__srcAvgPayloadSize": 0.04352390224537033,
+    "numeric__srcPayloadSize": 0.04051957944902854,
+    "numeric__src_byte_fraction": 0.038546996602134745,
+    "numeric__avgInterarrivalTime": 0.038176721228499515,
+    "numeric__dstAvgPayloadSize": 0.037880888596166326,
+    "numeric__total_bytes": 0.03749737310630323,
+    "numeric__avg_packet_size": 0.03521597210713348,
+    "categorical__dst_service_123": 0.029721227800706997,
+    "categorical__dst_service_ephemeral": 0.027807633043830434,
+    "numeric__flow_duration_ms": 0.02665145472320867,
+    "numeric__src_packet_fraction": 0.021964443194307733
+  }
+}

@@ -1,0 +1,181 @@
+{
+  "inventory_path": "/Users/sameerjivangikar/Desktop/College/Fourth Year/Networking/fingerprinting ml/datasets/cic 22/Device List.xlsx",
+  "inventory_sha256": "fe81d78db138adec103daaa4df247df0310848079ad546988f22f1f33dae1981",
+  "devices": {
+    "Amazon Echo Dot 1": {
+      "device_id": "cic_echodot1",
+      "device_type": "Smart Speaker",
+      "inventory_name": "Amazon Alexa Echo Dot 1",
+      "mac": "1c:fe:2b:98:16:dd"
+    },
+    "Amazon Echo Dot 2": {
+      "device_id": "cic_echodot2",
+      "device_type": "Smart Speaker",
+      "inventory_name": "Amazon Alexa Echo Dot 2",
+      "mac": "a0:d0:dc:c4:08:ff"
+    },
+    "Amazon Echo Spot": {
+      "device_id": "cic_echospot",
+      "device_type": "Smart Speaker",
+      "inventory_name": "Amazon Alexa Echo Spot",
+      "mac": "1c:12:b0:9b:0c:ec"
+    },
+    "Amazon Echo Studio": {
+      "device_id": "cic_echostudio",
+      "device_type": "Smart Speaker",
+      "inventory_name": "Amazon Alexa Echo Studio",
+      "mac": "08:7c:39:ce:6e:2a"
+    },
+    "Google Nest Mini": {
+      "device_id": "cic_nestmini",
+      "device_type": "Smart Speaker",
+      "inventory_name": "Google Nest Mini",
+      "mac": "cc:f4:11:9c:d0:00"
+    },
+    "Sonos One Speaker": {
+      "device_id": "cic_sonosone",
+      "device_type": "Smart Speaker",
+      "inventory_name": "Sonos One Speaker",
+      "mac": "48:a6:b8:f9:1b:88"
+    },
+    "Amcrest": {
+      "device_id": "cic_amcrestcam",
+      "device_type": "IP Camera",
+      "inventory_name": "AMCREST WiFi Camera",
+      "mac": "9c:8e:cd:1d:ab:9f"
+    },
+    "Arlo Basestation Camera": {
+      "device_id": "cic_arlobasestationcam",
+      "device_type": "Smart Hub",
+      "inventory_name": "Arlo Base Station",
+      "mac": "3c:37:86:6f:b9:51"
+    },
+    "ArloQ Camera": {
+      "device_id": "cic_arloqcam",
+      "device_type": "Smart Camera",
+      "inventory_name": "Arlo Q Camera",
+      "mac": "40:5d:82:35:14:c8"
+    },
+    "Borun Camera": {
+      "device_id": "cic_boruncam",
+      "device_type": "IP Camera",
+      "inventory_name": "Borun/Sichuan-AI Camera",
+      "mac": "c0:e7:bf:0a:79:d1"
+    },
+    "DLink Camera": {
+      "device_id": "cic_dlinkcam",
+      "device_type": "IP Camera",
+      "inventory_name": "DCS8000LHA1 D-Link Mini Camera",
+      "mac": "b0:c5:54:59:2e:99"
+    },
+    "HeimVision Camera": {
+      "device_id": "cic_heimvisioncam",
+      "device_type": "IP Camera",
+      "inventory_name": "HeimVision Smart WiFi Camera",
+      "mac": "44:01:bb:ec:10:4a"
+    },
+    "Home Eye Camera": {
+      "device_id": "cic_homeeyecam",
+      "device_type": "IP Camera",
+      "inventory_name": "Home Eye Camera",
+      "mac": "34:75:63:73:f3:36"
+    },
+    "Luohe Camera": {
+      "device_id": "cic_luohecam",
+      "device_type": "IP Camera",
+      "inventory_name": "Luohe Cam Dog",
+      "mac": "7c:a7:b0:cd:18:32"
+    },
+    "Nest Camera": {
+      "device_id": "cic_nestcam",
+      "device_type": "Smart Camera",
+      "inventory_name": "Nest Indoor Camera",
+      "mac": "44:bb:3b:00:39:07"
+    },
+    "Netatmo Camera": {
+      "device_id": "cic_netatmocam",
+      "device_type": "Smart Camera",
+      "inventory_name": "Netatmo Camera",
+      "mac": "70:ee:50:68:0e:32"
+    },
+    "SimCam": {
+      "device_id": "cic_simcam",
+      "device_type": "Smart Camera",
+      "inventory_name": "SIMCAM 1S (AMPAKTec)",
+      "mac": "10:2c:6b:1b:43:be"
+    },
+    "Amazon Plug": {
+      "device_id": "cic_amazonplug",
+      "device_type": "Smart Plug",
+      "inventory_name": "Amazon Plug",
+      "mac": "b8:5f:98:d0:76:e6"
+    },
+    "Atomi Coffee Maker": {
+      "device_id": "cic_atomicoffeemaker",
+      "device_type": "Coffee Maker",
+      "inventory_name": "Atomi Coffee Maker",
+      "mac": "68:57:2d:56:ac:47"
+    },
+    "Eufy Homebase": {
+      "device_id": "cic_eufyhomebase",
+      "device_type": "Smart Hub",
+      "inventory_name": "Eufy HomeBase 2",
+      "mac": "8c:85:80:6c:b6:47"
+    },
+    "Globe Lamp": {
+      "device_id": "cic_globelamp",
+      "device_type": "Smart Bulb",
+      "inventory_name": "Globe Lamp ESP_B1680C",
+      "mac": "50:02:91:b1:68:0c"
+    },
+    "HeimVision Lamp": {
+      "device_id": "cic_heimvisionlamp",
+      "device_type": "Smart Bulb",
+      "inventory_name": "HeimVision SmartLife Radio/Lamp",
+      "mac": "d4:a6:51:30:64:b7"
+    },
+    "Philips Hue Bridge": {
+      "device_id": "cic_philipshue",
+      "device_type": "Smart Bulb",
+      "inventory_name": "Philips Hue Bridge",
+      "mac": "00:17:88:60:d6:4f"
+    },
+    "Roomba Vacuum": {
+      "device_id": "cic_roomba",
+      "device_type": "Robot Vacuum",
+      "inventory_name": "iRobot Roomba",
+      "mac": "50:14:79:37:80:18"
+    },
+    "Smart Board": {
+      "device_id": "cic_smartboard",
+      "device_type": "Smart Board",
+      "inventory_name": "Smart Board",
+      "mac": "00:02:75:f6:e3:cb"
+    },
+    "Tekin Plug 1": {
+      "device_id": "cic_teckin1",
+      "device_type": "Smart Plug",
+      "inventory_name": "Teckin Plug 1",
+      "mac": "d4:a6:51:76:06:64"
+    },
+    "Tekin Plug 2": {
+      "device_id": "cic_teckin2",
+      "device_type": "Smart Plug",
+      "inventory_name": "Teckin Plug 2",
+      "mac": "d4:a6:51:78:97:4e"
+    },
+    "Yutron Plug 1": {
+      "device_id": "cic_yutron1",
+      "device_type": "Smart Plug",
+      "inventory_name": "Yutron Plug 1",
+      "mac": "d4:a6:51:20:91:d1"
+    },
+    "Yutron Plug 2": {
+      "device_id": "cic_yutron2",
+      "device_type": "Smart Plug",
+      "inventory_name": "Yutron Plug 2",
+      "mac": "d4:a6:51:21:6c:29"
+    }
+  },
+  "attribution": "Only Ethernet frames involving the inventory MAC are eligible."
+}

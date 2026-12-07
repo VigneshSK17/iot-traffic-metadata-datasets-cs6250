@@ -1,0 +1,38 @@
+{
+  "protocol": "audit_random",
+  "assignment_seed": 42,
+  "categories": [
+    "Coffee Maker",
+    "IP Camera",
+    "Robot Vacuum",
+    "Smart Board",
+    "Smart Bulb",
+    "Smart Camera",
+    "Smart Hub",
+    "Smart Plug",
+    "Smart Speaker"
+  ],
+  "note": "Legacy 80/20 random split, original nine labels; no validation tuning.",
+  "train_endpoint_counts": {
+    "IP Camera": 5185,
+    "Smart Camera": 3233,
+    "Smart Hub": 1654,
+    "Smart Speaker": 1265,
+    "Smart Bulb": 511,
+    "Smart Plug": 353,
+    "Robot Vacuum": 93,
+    "Coffee Maker": 72,
+    "Smart Board": 34
+  },
+  "validation_endpoint_counts": {
+    "Coffee Maker": 0,
+    "IP Camera": 0,
+    "Robot Vacuum": 0,
+    "Smart Board": 0,
+    "Smart Bulb": 0,
+    "Smart Camera": 0,
+    "Smart Hub": 0,
+    "Smart Plug": 0,
+    "Smart Speaker": 0
+  }
+}

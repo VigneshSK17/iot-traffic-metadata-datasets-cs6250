@@ -1,0 +1,8 @@
+numpy>=2.0
+pandas>=2.2
+polars>=1.30
+pyarrow>=18
+scikit-learn>=1.6
+dpkt==1.9.8
+openpyxl>=3.1
+torch>=2.5

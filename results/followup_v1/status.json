@@ -1,0 +1,191 @@
+{
+  "cic_legacy_audit_random_legacy_42": {
+    "status": "complete"
+  },
+  "cic_legacy_audit_random_no_identifiers_42": {
+    "status": "complete"
+  },
+  "cic_legacy_audit_random_rich_42": {
+    "status": "complete"
+  },
+  "unsw_random_compact_42": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "unsw_random_rich_42": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "unsw_future_compact_42": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "unsw_future_rich_42": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "unsw_unseen_compact_42": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "unsw_unseen_rich_42": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "cic_random_compact_42": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "cic_random_rich_42": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "cic_future_compact_42": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "cic_future_rich_42": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "cic_unseen_compact_42": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "cic_unseen_rich_42": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "unsw_random_compact_43": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "unsw_random_rich_43": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "unsw_future_compact_43": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "unsw_future_rich_43": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "unsw_unseen_compact_43": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "unsw_unseen_rich_43": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "cic_random_compact_43": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "cic_random_rich_43": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "cic_future_compact_43": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "cic_future_rich_43": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "cic_unseen_compact_43": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "cic_unseen_rich_43": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "unsw_random_compact_44": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "unsw_random_rich_44": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "unsw_future_compact_44": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "unsw_future_rich_44": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "unsw_unseen_compact_44": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "unsw_unseen_rich_44": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "cic_random_compact_44": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "cic_random_rich_44": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "cic_future_compact_44": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "cic_future_rich_44": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "cic_unseen_compact_44": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "cic_unseen_rich_44": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "unsw_future_rich_42_pca": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "unsw_unseen_rich_42_pca": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "unsw_unseen_rich_42_original_labels": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "cic_future_rich_42_pca": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "cic_unseen_rich_42_pca": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "cic_unseen_rich_42_original_labels": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "unsw_unseen_rich_42_history": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "unsw_unseen_rich_42_cnn": {
+    "status": "complete",
+    "returncode": 0
+  },
+  "unsw_unseen_rich_42_lstm": {
+    "status": "complete",
+    "returncode": 0
+  }
+}
